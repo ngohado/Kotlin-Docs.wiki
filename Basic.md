@@ -8,7 +8,7 @@ Trong *java* chúng ta khai báo biến như vầy:
 
   final String u = "hi"; //khai báo một constant
 ```
-Với *kotlin*, chúng ta có từ khóa var để khai báo biến và val để khai báo một constant, cú pháp sẽ là:
+Với *kotlin*, chúng ta có từ khóa `var` để khai báo biến và `val` để khai báo một constant, cú pháp sẽ là:
 ```
   var s: String
   s = "hello"
@@ -18,11 +18,11 @@ Với *kotlin*, chúng ta có từ khóa var để khai báo biến và val đ�
   var u = "hey" //Có thể không xác định kiểu cho biến mà để tự compiler xác định
 ```
 Note:
-- *kotlin* không yêu cầu dấu ; sau mỗi statement nữa
+- *kotlin* không yêu cầu dấu `;` sau mỗi statement nữa
 - Cơ chế giúp *kotlin* tự xác định kiểu của biến gọi là Type inference, ngoài tự suy ra kiểu biến, cơ chế này còn sử dụng trong **single-expression function** (sẽ nói sau), làm cho boilerplate code giảm đi rất nhiều
 
-##2. Kiểu dữ liệu
-Everything trong *kotlin* đều là đối tượng, không còn dữ liệu kiểu nguyên thủy (primitive type) nữa. Điều này giúp cho mọi biến đều sử dụng được generic, gọi được các function, property hoặc có thể gán được bằng null
+## 2. Kiểu dữ liệu
+Everything trong *kotlin* đều là đối tượng, không còn dữ liệu kiểu nguyên thủy (primitive type) nữa. Điều này giúp cho mọi biến đều sử dụng được generic, gọi được các function, property hoặc có thể gán được bằng `null`
 
 Tiếp theo, chúng ta sẽ nói về các kiểu dữ liệu trong *kotlin*:
 - numbers
@@ -31,13 +31,13 @@ Tiếp theo, chúng ta sẽ nói về các kiểu dữ liệu trong *kotlin*:
 - strings
 - arrays
 
-###a. Numbers
-####Size
+### a. Numbers
+#### Size
 Độ dài bit của từng kiểu được thể hiện trong bảng sau:
 ![](http://imgur.com/M5mWEEb.png)
 Note: character không được coi là kiểu số trong *kotlin*
 
-####Constant literal
+#### Constant literal
 Tương tự như trong *java*, *kotlin* cũng có các constant literal để xác định kiểu dữ liệu cho các số:
 ```
   val int = 123
@@ -48,14 +48,14 @@ Tương tự như trong *java*, *kotlin* cũng có các constant literal để x
   val binary = 0b0001
 ```
 
-####Dấu gạch ngang '\_'
+#### Dấu gạch ngang '\_'
 Từ *kotlin* 1.1, khi sử dụng một số có nhiều chữ số, ta có thể sử dụng dấu gạch ngang để code dễ đọc hơn
 ```
 val million = 1_000_000
 val billion = 1_000_000_000L
 ```
 
-####Explicity conversion (Chuyển đổi kiểu tường minh)
+#### Explicity conversion (Chuyển đổi kiểu tường minh)
 Trong *java*, khi muốn convert một biến có kiểu dữ liệu nhỏ hơn sang kiểu lớn hơn, ta chỉ cần gán biến đó cho một biến khác với kiểu dữ liệu ta muốn convert
 ```
   byte b = 1;
@@ -67,7 +67,7 @@ Với *kotlin*, việc này là không thể bởi: *kotlin* không hỗ trợ v
   val b: Byte = 1
   val i: Int = b //compiler báo lỗi: type mismatch
 ```
-Để làm việc này, ta bắt buộc phải dùng các hàm được hỗ trợ bởi *kotlin* như:
+Để làm việc này, ta bắt buộc phải dùng các function được hỗ trợ bởi *kotlin* như:
 -	`toByte(): Byte`
 -	`toShort(): Short`
 -	`toInt(): Int`
@@ -81,7 +81,7 @@ Với *kotlin*, việc này là không thể bởi: *kotlin* không hỗ trợ v
   val i: Int = b.toInt() //ngon
 ```
 
-####Toán tử
+#### Toán tử
 Với *kotlin*, các toán tử là một function member của các lớp, chúng ta có thể sử dụng các toán tử này như một function hoặc gọi chúng như một toán tử trung tố(**infix**) và overload các toán tử này. Các toán tử thao tác về bit bao gồm:
 -	`shl(bits)` – signed shift left (Java's <<)
 -	`shr(bits)` – signed shift right (Java's >>)
@@ -96,7 +96,7 @@ Với *kotlin*, các toán tử là một function member của các lớp, chú
   val y = 1.shl(2).and(0x000FF000)
 ```
 
-###b. Characters
+### b. Characters
 Lớp đại diện cho character trong *kotlin* là `Char`. Để biểu diễn một ký tự, ta dùng dấu nháy đơn
 
 ```
@@ -106,13 +106,13 @@ Lớp đại diện cho character trong *kotlin* là `Char`. Để biểu diễn
 
 Note: `Char` không được coi là số trong *kotlin*. Bởi vậy, việc gán như trên sẽ không thành công
 
-###c. Boolean
+### c. Boolean
 Lớp đại diện cho kiểu Boolean trong *kotlin* là `Boolean`. Boolean có 2 giá trị là `true` và `false`. Các toán tử được hỗ trợ cho Boolean là:
 - `||` - phép tuyển
 - `&&` - phép hội
 - `!` - phủ định
 
-###d. String
+### d. String
 Đại diện cho string trong *kotlin* là lớp `String`. String là kiểu immutable. Thành phần của string là các character, có thể truy cập bằng cách dùng `[]`
 **java**
 
@@ -127,7 +127,7 @@ Lớp đại diện cho kiểu Boolean trong *kotlin* là `Boolean`. Boolean có
   s[0] // 'h'
 ```
 
-####String Literals
+#### String Literals
 *kotlin* có 2 loại literal:
 - Double quote: để xuống dòng hoặc tab thì sử dụng các ký tự đặc biệt: `\n`, `\t`...
 
@@ -144,7 +144,7 @@ val s1 = "hello\n"
   """
 ```
 
-####String template
+#### String template
 *kotlin* cho phép truyền biến vào string bằng cách sử dụng từ khóa `${}`
 **java**
 ```
@@ -157,11 +157,11 @@ val s3 = "abc"
 val str = "$s3.length is ${s3.length}" // "abc.length is 3"
 ```
 
-###e. Arrays
+### e. Arrays
 Lớp đại diện cho mảng trong *kotlin* là `Array`. Việc truy cập vào các phần tử sử dụng get, set hoặc [], `size` là một thuộc tính của lớp `Array`.
 
-####Khởi tạo
-Để tạo mảng, ta sử dụng hàm `arrayOf` hoặc hàm tạo
+#### Khởi tạo
+Để tạo mảng, ta sử dụng function `arrayOf` hoặc hàm tạo
 
 ```
   val a: Array<Int> = arrayOf(1,2,3,4) // [1,2,3,4]
@@ -170,7 +170,7 @@ Lớp đại diện cho mảng trong *kotlin* là `Array`. Việc truy cập và
   }) //[0,3,6,9]
 ```
 
-####Bất biến
+#### Bất biến
 `Array` trong *kotlin* là một đại lượng bất biến. Bởi vậy, không thể gán một `Array<String>` cho một `Array<Any>` (Mọi lớp trong *kotlin* đều extends từ đối tượng `Any`)
 **java**
 
@@ -185,10 +185,10 @@ Lớp đại diện cho mảng trong *kotlin* là `Array`. Việc truy cập và
   var a3: Array<Any> = a2 //compiler sẽ báo lỗi
 ```
 
-####Các lớp Array khác
+#### Các lớp Array khác
 *kotlin* có hỗ trợ một số các lớp để chuyên lưu trữ các giá trị nguyên thủy nhằm giảm bớt chi phí boxing: `ByteArray`, `ShortArray`, `IntArray`… Tuy nhiên thì các lớp này k có quan hệ kế thừa gì với `Array`. Tuy nhiên, các lớp này vẫn có thuộc tính và function tương tự như `Array`
 
-##3. Null safety
+## 3. Null safety
 *kotlin* cung cấp cả 2 kiểu là non-null và nullable(như trong java). Từ bây giờ, exception chỉ có thể null trong trường hợp
 -	Tự throw `NullPointerException()`
 -	Sử dụng toán tử !! (sẽ được nói sau)
@@ -206,7 +206,7 @@ Với một biến non-null, việc gán null sẽ là không thể
 ```
 Khi kiểu biến là non null, việc gọi đến các biến, function hoàn toàn safe. Ngược lại, nếu truy cập đến một biến có kiểu nullable, NPE vẫn có thể xảy ra -> unsafe call
 
-###Safe call
+### Safe call
 Sử dụng dấu `?` để safe call
 
 ```
@@ -222,7 +222,7 @@ Trong trường hợp này, nếu biến e null, kết quả trả về sẽ là
 ```
 Trong trường hợp này, nếu user null hoặc name null, giá trị trả về cho length là null. Nếu tất cả không null, length khi này mới có giá trị.
 
-Để thực hiện việc gì chỉ với các giá trị khác null, ta có thể sử dụng hàm `let`
+Để thực hiện việc gì chỉ với các giá trị khác null, ta có thể sử dụng function `let`
 
 ```
   val listWithNulls: List<String?> = listOf("A", null)
@@ -231,7 +231,7 @@ Trong trường hợp này, nếu user null hoặc name null, giá trị trả v
   }
 ```
 
-###Toán tử elvis
+### Toán tử elvis
 Bình thường, để gán giá trị cho một biến, ta làm như thế này
 
 ```
@@ -255,7 +255,7 @@ Ngoài ra, vì `throw` và `return` là biểu thức trong *kotlin*, ta có th�
   }
 ```
 
-###Toán tử `!!`
+### Toán tử `!!`
 
 ```
   val l = b!!.length
@@ -264,27 +264,27 @@ Với !!, nếu b không null, l = b.length. Nếu b null, NPE sẽ được thr
 
 **-> Với kotlin, NPE xuất hiện nếu nó được yêu cầu một cách tường minh chứ không thể xuất hiện nếu bạn không mong muốn**
 
-##4. Toán tử so sánh
+## 4. Toán tử so sánh
 Trong *kotlin*, có 2 loại đẳng thức:
 -	Referential equality: 2 references trỏ tớ cùng một object
--	Structural equality: hàm `equals`
+-	Structural equality: function `equals`
 
-###Referential equality
+### Referential equality
 Toán tử `===` và khác là `!==`. a === b khi và chỉ khi a và b cùng trỏ đến cùng một object
 
-###Structural equality
+### Structural equality
 Toán tử  `==`  và khác  `!=`. Theo quy ước, khi gọi a == b, compiler sẽ tự động translate thành
 
 ```
   a?equals(b) ?: (b===null)
 ```
 
-Tức là nếu a không null, sẽ gọi hàm equals để kiểm tra với b, nếu a null, thì sẽ kiểm tra b có trỏ tới null không
+Tức là nếu a không null, sẽ gọi function equals để kiểm tra với b, nếu a null, thì sẽ kiểm tra b có trỏ tới null không
 
 **Note:** Lưu ý: khi sử dụng a==null, mặc định compiler sẽ tự động chuyển thành a===null
 
-##5. Check kiểu và casting
-###Kiểm tra kiểu biến
+## 5. Check kiểu và casting
+### Kiểm tra kiểu biến
 Với *java*, ta sử dụng từ khóa `instanceOf`. Với *kotlin*, để kiểm tra kiểu biến trong *kotlin*, ta sử dụng `is` và `!is`
 **java**
 
@@ -301,21 +301,21 @@ Với *java*, ta sử dụng từ khóa `instanceOf`. Với *kotlin*, để ki�
   }
 ```
 
-###Casting
+### Casting
 Sử dụng toán tử `as`
 
 ```
   val t: String =  y as String
 ```
 
-####Unsafe cast
+#### Unsafe cast
 Trong java, nếu việc cast không thành công, sẽ có một exception có thể được throw: `ClassCastException`.Với giá trị null, đối tượng không thể cast thành đối tượng nào không phải là nullable. Nếu y = null trong trường hợp trên, sẽ có exception được bắn ra. Để cast được, kotlin cung cấp như sau
 
 ```
   val t:String? = null as String?
 ```
 
-####Safe cast
+#### Safe cast
 Để tránh việc exception được bắn ra, *kotlin* cung cấp `as?`
 
 ```
@@ -323,7 +323,7 @@ Trong java, nếu việc cast không thành công, sẽ có một exception có 
 ```
 s4 sẽ có giá trị của s5 nếu s5 không null, ngược lại, s4 = null.
 
-####Smart casting
+#### Smart casting
 Trong một số trường hợp, chúng ta không phải cast một cách tường minh vì compiler sẽ track việc check kiểu bằng `is` và sẽ tự động cast nếu cần:
 
 ```
@@ -337,8 +337,8 @@ Trong một số trường hợp, chúng ta không phải cast một cách tư�
   if (s !is String || s.length == 0) return // x được tự động cast thành kiểu String
 ```
 
-##6. Cấu trúc điều khiển
-###a. Cấu trúc if
+## 6. Cấu trúc điều khiển
+### a. Cấu trúc if
 Trong *kotlin*, if là một biểu thức. Bởi vậy, *kotlin* không còn toán tử 3 yếu tố
 **java**
 
@@ -360,7 +360,7 @@ Trong *kotlin*, if là một biểu thức. Bởi vậy, *kotlin* không còn to
 ```
 Nếu là khối lệnh, giá trị ở cuối khối lệnh là giá trị trả về. Khi gán giá trị, nhánh else bắt buộc phải có
 
-###b. Cấu trúc when:
+### b. Cấu trúc when:
 Cấu trúc when thay thế switch trong *java*. Cấu trúc của when là
 
 ```
@@ -422,7 +422,7 @@ Hoặc kiểu dữ liệu
   }
 ```
 
-###c. Cấu trúc for
+### c. Cấu trúc for
 Một số so sánh
 
 - Vòng lặp xuôi
@@ -502,7 +502,7 @@ Một số so sánh
   }
 ```
 
-###d. Cấu trúc while
+### d. Cấu trúc while
 Tương tự như *java*
 
 ```
@@ -515,13 +515,13 @@ Tương tự như *java*
   } while (y != null) // y is visible here!
 ```
 
-###e. break, continue và return
+### e. break, continue và return
 Chức năng của từng từ khóa mặc định như sau:
--	`return`: thoát khỏi hàm gần nhất
+-	`return`: thoát khỏi function gần nhất
 -	`break`: thoát khỏi vòng lặp gần nhất
 -	`continue`: tiếp tục bước tiếp theo của vòng lặp gần nhất
 
-####Label với break và continue
+#### Label với break và continue
 Để chỉ định break và continue đến một expression nào đó, sử dụng label: `@label`
 
 ```
@@ -533,7 +533,7 @@ Chức năng của từng từ khóa mặc định như sau:
 ```
 Mặc định, nếu không có label `@loop`, `break` sẽ thoát ra khỏi vòng lặp gần nhất, vòng lặp j. Với label `@loop`, `break@loop` sẽ thoát ra cả 2 vòng lặp. Tương tự như vậy, `continue` cũng có thể dung label để đi đến bước tiếp theo của vòng lặp
 
-####Label với return
+#### Label với return
 
 ```
   fun foo(){
@@ -545,7 +545,7 @@ Mặc định, nếu không có label `@loop`, `break` sẽ thoát ra khỏi vò
     }
   }
 ```
-Với trường hợp trên, câu lệnh `return` sẽ chỉ thoát ra khỏi hàm `forEach`, và sẽ làm tiếp các công việc phía sau. Nếu không có label, `return` sẽ thoát ra khỏi hàm `foo()`. Ta có thể đặt label hoặc sử dụng implicit label được định nghĩa dựa theo tên hàm
+Với trường hợp trên, câu lệnh `return` sẽ chỉ thoát ra khỏi function `forEach`, và sẽ làm tiếp các công việc phía sau. Nếu không có label, `return` sẽ thoát ra khỏi function `foo()`. Ta có thể đặt label hoặc sử dụng implicit label được định nghĩa dựa theo tên function
 
 ```
 fun foo(){
@@ -564,7 +564,7 @@ Ngoài ra, ta còn có thể sử dụng label vs `return` trong trường hợp
   return lit@ 4
 ```
 
-##7. Visibility modifier
+## 7. Visibility modifier
 Trong *java*, để định nghĩa khả năng truy cập của các property, function của một class, ta sử dụng access modifier. Trong *kotlin*, đó là visibility modifier. Visibility modifier của kotlin gồm 4 mức, tương đương như với java:
 -	`public`
 -	`internal`
@@ -576,8 +576,8 @@ Trong *java*, để định nghĩa khả năng truy cập của các property, f
 -	`protected`: chỉ được khai báo với function hoặc property bên trong class, interface. Tương tự như trong java
 -	`private`: tương tự như trong java
 
-##8. Khởi tạo một lớp
-Trong *java*, để khởi tạo một class, ta sử dụng từ khóa `new`, với *kotlin*. Hàm tạo được gọi như một function bình thường
+## 8. Khởi tạo một lớp
+Trong *java*, để khởi tạo một class, ta sử dụng từ khóa `new`, với *kotlin*. Function tạo được gọi như một function bình thường
 **java**
 
 ```
