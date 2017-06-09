@@ -140,5 +140,52 @@ ints.filter { it > 0 }.forEach {
 print(sum)
 ```
 
+### Function Literals
+Theo mình tìm hiểu định nghĩa của `Function Literals` như sau và mình thấy hợp lý: [Comment](https://stackoverflow.com/questions/12314905/exact-meaning-of-function-literal-in-javascript)
+
+> A function literal is just an expression that defines an unnamed function.
+
+Một số ví dụ về function literal trong `Kotlin`:
+
+```
+val m = { (x : String) -> println("$x") }
+val n : (String) -> Unit = { x -> println("$x") }
+val o : (String) -> Unit = { (x : String) -> println("$x") }
+
+fun main(args : Array<String>) {
+    m("good morning")
+    n("good morning")
+    o("good morning")
+}
+```
+
+Tất cả `m`, `n` và `o` đều thực hiện chức năng như nhau.
+
+#### Function Literals với receiver
+
+Nếu bạn nào đọc docs bằng tiếng anh có thể hiểu `receiver object` nói đến đối tượng thực hiện `extension`:
+
+```
+fun Person.run() {
+  ...
+}
+```
+
+Đoạn code trên class `Person` được coi là `receiver object`.
+
+Để extension class Int một function sum bình thường sẽ như sau:
+
+```
+fun Int.(other: Int): Int {
+  return this + other
+}
+```
+
+Vỡi việc sử dụng function literal như sau:
+
+```
+val sum = fun Int.(other: Int): Int = this + other
+``` 
+
 ### Inline function (Nâng cao)
 *(Coming soon)*
