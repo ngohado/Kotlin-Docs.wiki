@@ -571,7 +571,7 @@ Trong *java*, để định nghĩa khả năng truy cập của các property, f
 -	`protected`
 -	`private`
 
-**Note:** khi không có modifier nào được chỉ định, modifier mặc định là public.
+**Note:** khi không có modifier nào được chỉ định, modifier mặc định là `public`.
 -	`public`: tương tự như trong java
 -	`internal`: ta cần làm quen với khái niệm module. Từ khóa internal cho phép các property, function chỉ được truy cập từ các class, function trong cùng module
 -	`protected`: chỉ được khai báo với function hoặc property bên trong class, interface. Tương tự như trong java
