@@ -592,3 +592,31 @@ Trong *java*, để khởi tạo một class, ta sử dụng từ khóa `new`, v
 ```
   var user: User = User("tu", 22)
 ```
+
+## 9. Biểu thức This
+Để biểu thị đối tượng hiện tại, ta sử dụng bieru thức `this`
+- Trong một thành phần của class, `this` tham chiếu đến đối tượng hiện tại của class
+- Trong **extension function**, `this` biểu thị param của function - tức là giá trị được truyền vào bên trái dấu `.`
+Nếu `this` không có label chỉ định đối tượng chỉ vào, `this` tham chiếu tới phạm vi chứa gần nhất. Để tham chiếu đến một phạm vi khác, *label chỉ định* sẽ được sử dụng
+
+### Label chỉ định
+Để truy cập đến `this` từ phạm vi bên ngoài (một class hoặc extension function), chúng ta sử dụng `this@label` với `@label` là chỉ định đến phạm vi `this` mong muốn
+
+```
+  class A { // implicit label @A
+      inner class B { // implicit label @B
+          fun Int.foo() { // implicit label @foo
+              val a = this@A // trỏ đến lớp A
+              val b = this@B // trỏ đến lớp B
+
+              val c = this // trỏ đến param (một số Int) của function foo() bởi foo() là một extension function
+              val c1 = this@foo // trỏ đến param (một số Int) của function foo() bởi foo() là một extension function
+
+              val funLit2 = { s: String ->
+                  // trỏ đến param (một số Int) của function foo() bởi foo() là một extension function
+                  val d1 = this
+              }
+          }
+      }
+  }
+```
