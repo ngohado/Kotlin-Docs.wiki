@@ -1,7 +1,7 @@
 # Tài liệu Kotlin tiếng Việt
 
 ## Giới thiệu
-Đây là tài liệu Kotlin được xây dựng dựa trên tài liệu chính của [Kotlin](http://kotlinlang.org/docs/reference/) và các quan điểm của người viết về các vấn đề trong Kotlin.
+Đây là tài liệu Kotlin được xây dựng dựa trên tài liệu chính thức của [Kotlin](http://kotlinlang.org/docs/reference/) và các quan điểm của người viết về các vấn đề trong Kotlin.
 
 ## Người xây dựng
 
