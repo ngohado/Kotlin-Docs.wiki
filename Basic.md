@@ -570,6 +570,7 @@ Trong *java*, để định nghĩa khả năng truy cập của các property, f
 -	`internal`
 -	`protected`
 -	`private`
+
 **Note:** khi không có modifier nào được chỉ định, modifier mặc định là public.
 -	`public`: tương tự như trong java
 -	`internal`: ta cần làm quen với khái niệm module. Từ khóa internal cho phép các property, function chỉ được truy cập từ các class, function trong cùng module
@@ -578,6 +579,7 @@ Trong *java*, để định nghĩa khả năng truy cập của các property, f
 
 ## 8. Khởi tạo một lớp
 Trong *java*, để khởi tạo một class, ta sử dụng từ khóa `new`, với *kotlin*. Function tạo được gọi như một function bình thường
+
 **java**
 
 ```
