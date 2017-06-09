@@ -173,7 +173,7 @@ fun Person.run() {
 
 Đoạn code trên class `Person` được coi là `receiver object`.
 
-Để extension class Int một function sum bình thường sẽ như sau:
+Để extension class `Int` một function `sum()` bình thường sẽ như sau:
 
 ```
 fun Int.(other: Int): Int {
