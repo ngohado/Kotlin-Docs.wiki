@@ -378,6 +378,7 @@ fun add(vararg array: Int) : Int {
 ```
 
 Ta sử dụng từ khóa `vararg`. Và cũng tương tự như `Java`, biến array được coi là một mảng.
+
 **Lưu ý:** Chỉ có một param được đánh dấu là `vararg`. Nếu param không phải là param cuối cùng, khi gọi hàm, ta phải chỉ định rõ các param sau đó
 
 ```
