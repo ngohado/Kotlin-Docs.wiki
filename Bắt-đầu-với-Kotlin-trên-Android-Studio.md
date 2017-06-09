@@ -99,3 +99,10 @@ Nếu bạn đã có file Activity bằng *java*, bạn có thể convert từ *
       }
   }
 ```
+
+## Chạy ứng dụng
+Sau các bước cài đặt trước, ứng dụng hiện tại đã có thể chạy trên các thiết bị. Phần này giống hệt với cách chạy các ứng dụng viết bằng *java*.
+
+ *Kotlin* có dung lượng khá nhỏ: thư viện có dung lượng xấp xỉ 859KB (ver 1.1.2-2). Tức là *kotlin* chỉ thêm một #xíu dung lượng cho file .apk
+
+ Compiler của *kotlin* cũng cho ra byte-code. Bởi vậy, thực sự không có nhiều khác biệt giữa các ứng dụng viết bằng *java* và *kotlin*
