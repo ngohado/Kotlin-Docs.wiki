@@ -34,7 +34,9 @@ Tiếp theo, chúng ta sẽ nói về các kiểu dữ liệu trong *kotlin*:
 ### a. Numbers
 #### Size
 Độ dài bit của từng kiểu được thể hiện trong bảng sau:
+
 ![](http://imgur.com/M5mWEEb.png)
+
 Note: character không được coi là kiểu số trong *kotlin*
 
 #### Constant literal
