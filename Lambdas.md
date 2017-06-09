@@ -176,7 +176,7 @@ fun Person.run() {
 Để extension class `Int` một function `sum()` bình thường sẽ như sau:
 
 ```
-fun Int.(other: Int): Int {
+fun Int.sum(other: Int): Int {
   return this + other
 }
 ```
