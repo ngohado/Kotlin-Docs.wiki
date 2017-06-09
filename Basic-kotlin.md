@@ -1,6 +1,6 @@
-#Kotlin basic
+# Kotlin basic
 
-##1. Val và var
+## 1. Val và var
 Trong *java* chúng ta khai báo biến như vầy:
 ```
   String s;
