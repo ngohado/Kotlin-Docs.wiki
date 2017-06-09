@@ -57,6 +57,41 @@ val million = 1_000_000
 val billion = 1_000_000_000L
 ```
 
+#### Representation (Biểu diễn number)
+Trong *java*, number được lưu trữ một cách vật lý như kiểu dữ liệu nguyên thủy của JVM trừ khi chúng ta cần biến đó có thể gán được bằng null (VD: Int?) hoặc có thể sử dụng với generic. Trong trường hợp đó, number sẽ được boxing - tức là tự wrap kiểu nguyên thủy đó để nó trở thành kiểu `Object`.
+
+**Note:** khi boxing, định danh của number **không nhất thiết được giữ lại**
+
+```
+  val a: Int = 10000
+  print(a === a) // Prints 'true'
+  val boxedA: Int? = a
+  val anotherBoxedA: Int? = a
+  print(boxedA === anotherBoxedA) // !!!Prints 'false'!!!
+```
+Với toán tử `===`, `boxedA` và `anotherBoxedA` bằng nhau khi và chỉ khi 2 biến này trỏ đến cùng 1 đối tượng. Trong trường hợp này, khi gán giá trị `10000` cho biến `a`. `10000` sẽ được boxing thành kiểu `Int`. Bởi vậy, theo như suy luận bình thường, biến `boxedA` và `anotherBoxedA` được gán bằng `a` sẽ bằng nhau vì cùng trỏ tới cùng một object là `a`. Tuy nhiên, với các giá trị từ 0 -> 127 (2^7 - 1), các đối tượng này sẽ được lưu trong cùng một vùng nhớ. Với các giá trị lớn hơn mốc 127 này, vì boxing, các định danh sẽ không được giữ, tức là 2 biến `boxedA` và `anotherBoxedA` sẽ trỏ đến 2 vùng nhớ khác nhau. Bởi vậy, `boxedA ==== anotherBoxedA` trả về `false`
+
+Thử lại với `a = 127`
+
+```
+  val a: Int = 127
+  print(a === a) // Prints 'true'
+  val boxedA: Int? = a
+  val anotherBoxedA: Int? = a
+  print(boxedA === anotherBoxedA) // !!!Prints 'true'!!!
+```
+
+Mặt khác, nó giữ lại sự bằng nhau:
+
+```
+  val a: Int = 10000
+  print(a == a) // Prints 'true'
+  val boxedA: Int? = a
+  val anotherBoxedA: Int? = a
+  print(boxedA == anotherBoxedA) // Prints 'true'
+```
+Toán tử `==` trả về `true` nếu 2 biến không null và có giá trị bằng nhau
+
 #### Explicity conversion (Chuyển đổi kiểu tường minh)
 Trong *java*, khi muốn convert một biến có kiểu dữ liệu nhỏ hơn sang kiểu lớn hơn, ta chỉ cần gán biến đó cho một biến khác với kiểu dữ liệu ta muốn convert
 ```
