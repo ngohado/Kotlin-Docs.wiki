@@ -1,1 +1,21 @@
-Welcome to the Kotlin-Docs wiki!
+# Tài liệu Kotlin tiếng Việt
+
+## Giới thiệu
+Đây là tài liệu Kotlin được xây dựng dựa trên tài liệu chính của [Kotlin](http://kotlinlang.org/docs/reference/) và các quan điểm của người viết về các vấn đề trong Kotlin.
+
+## Người xây dựng
+
+Tài liệu được xây dựng bởi [Hoa Anh Tú](https://github.com/srinnix1395) và [Ngô Hải Đoàn](https://github.com/ngohado).
+
+## Nội dung
+- [Kotlin cơ bản](https://github.com/ngohado/Kotlin-Docs/wiki/Basic)
+- [Function trong kotlin](https://github.com/ngohado/Kotlin-Docs/wiki/Function)
+- [Sử dụng lambda trong kotlin](https://github.com/ngohado/Kotlin-Docs/wiki/Basic)
+- [Bắt đầu với kotlin trên Android Studio](https://github.com/ngohado/Kotlin-Docs/wiki/Getting-started-with-Kotlin-in-Android-Studio)
+*Các phần tiếp theo sẽ được cập nhật*
+
+## Tài liệu tham khảo
+- [Kotlin Official Docs](http://kotlinlang.org/docs/reference/)
+- Sách Programming Kotlin - Stephen Samuel, Stefan Bocutiu
+
+
