@@ -1,0 +1,144 @@
+## Higher-Order Functions và Lambdas
+
+Higher-Order function là function có thể nhận một function như một param hoặc có thể trả về một function:
+
+```
+fun doSomethingWithNumber(number: Int, receiver: (String?) -> Unit) {
+    var result: String? = null
+    //...do complex work with number
+
+    receiver(result)
+}
+```
+
+Function `doSomethingWithNumber()` có 2 param là `number` kiểu `Int` và `receiver` là một function `(String?) -> Unit` với `String` là kiểu của tham số truyền vào và `Unit` (`Void`) là kiểu trả về của hàm.
+Ta có thể gọi `doSomethingWithNumber()` bằng những cách sau:
+- Function References:
+
+```
+doSomethingWithNumber(1000, ::processWithResult)
+
+fun processWithResult(result: String?) : Unit {
+    // do something with result
+}
+```
+Lúc này sau khi mà function `doSomethingWithNumber()` gọi `receiver(result)`, sẽ nhảy vào function `processWithResult()` với `result` được truyền từ function `doSomethingWithNumber()`, điều này giống với `callback` trong `Java` hay các ngôn ngữ khác. Thay vì ta truyền `interface` thì ở đây ta truyền `reference` của function vào bằng cách sử dụng toán tử `::` và tên function.
+
+Nói thêm một chút về `Function References`. Toán tử `::` có thể sử dụng với các overload function ví dụ như:
+
+```
+fun isOdd(x: Int) = x % 2 != 0
+fun isOdd(s: String) = s == "brillig" || s == "slithy" || s == "tove"
+
+val numbers = listOf(1, 2, 3)
+println(numbers.filter(::isOdd)) // refers to isOdd(x: Int)
+```
+
+- Function Anonymous
+
+```
+doSomethingWithNumber(1000, fun(result: String?) {
+    // do something with result
+})
+```
+Thay vì truyền reference của function vào, ta định nghĩa luôn function ở argument. Function Anonymous khá giống với với các function thông thường, chỉ khác một điều là tên của function bị bỏ qua.
+
+- Lambda
+
+Một số tổng quan ngắn gọn về Lambda:
+1. Biểu thức của lambda luôn được bao bởi `{}`
+2. Nếu lambda function có bất kì param nào nó phải ở trước toán tử `->` (kiểu dữ liệu của param có thể được bỏ qua)
+3. Body của lambda function phải ở sau toán tử `->`
+
+```
+//1
+doSomethingWithNumber(1000, { result ->
+    // do something with result
+})
+
+//2
+doSomethingWithNumber(1000, { result : String? ->
+    // do something with result
+})
+
+//3
+doSomethingWithNumber(1000) { result ->
+    // do something with result
+}
+```
+
+3 cách sử dụng trên là như nhau và như các cách `function reference` và `function anonymous`. Cách gọi thứ 3 nhìn có vẻ khác biệt chút so với 2 cách gọi còn lại. Một điểm thêm ở đây là nếu param cuối là function thì ta có thể khai báo `lambda function` bên ngoài `()`.
+
+### it: implicit name of a single parameter
+
+```
+doSomethingWithNumber(1000) {
+    println("The result is $it")
+    // do something with result
+}
+```
+
+Có thể hiểu ở đây `it` là tên đại diện cho parameter duy nhất
+
+### Destructuring trong Lambdas
+
+Trong phần `Function` mình đã giới thiệu về `Destructure`, áp dụng nó với Lambdas không có gì khác biệt lắm.
+
+```
+map.mapValues { entry -> "${entry.value}!" }
+map.mapValues { (key, value) -> "$value!" }
+```
+
+Ở đây ta đã `destructure` entry ra 2 tham số `key` và `value`.
+
+### Lambda return
+
+```
+//The first way
+ints.filter {
+    val shouldFilter = it > 0
+    shouldFilter
+}
+
+//The second way
+ints.filter {
+    val shouldFilter = it > 0
+    return@filter shouldFilter
+}
+```
+
+Ở đây ta có một một `Collection` `ints` gọi đến function `filter()`, param của function `filter()` là function có kiểu trả về là `Boolean`. Ta sử dụng `lambda` để thực hiện điều này. Có 2 cách để return một function:
+1. Cách thứ nhất, giá trị của biểu thức cuối cùng trùng với return type sẽ được coi là giá trị trả về, `shouldFilter` được coi là giá trị trả về.
+2. Cách thứ hai, sử dụng [Return at Labels](https://kotlinlang.org/docs/reference/returns.html#return-at-labels) để xác định vị trí trả về, nếu chỉ để `return shouldFilter` nó sẽ hiểu là đang return trả function bên ngoài.
+
+### Closures
+
+Lambda, anonymous function, local function và [object expression](https://kotlinlang.org/docs/reference/object-declarations.html#object-expressions) đều có thể truy cập `closure` của nó (nôm na như là vùng bên ngoài khai báo nó). Nó có thể truy cập các function, biến và param được khởi tạo ở bên ngoài, không giống `Java`, ta chỉ sử dụng được các biến và param ở vùng bên ngoài nếu như chúng được khai báo là `final`
+
+
+**Java**
+
+```
+final String username = edtUsername.getText().toString();
+
+btnLogin.setOnClickListener(new View.OnClickListener() {
+  @Override
+  public void onClick(View v) { //username phải là final
+    if (username != null && !username.isEmpty()) {
+      //.....
+    }
+  }
+});
+```
+
+**Kotlin**
+```
+var sum = 0
+ints.filter { it > 0 }.forEach {
+    sum += it //sum không cần phải là val (final)
+}
+print(sum)
+```
+
+### Inline function (Nâng cao)
+*(Coming soon)*
