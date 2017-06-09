@@ -21,7 +21,7 @@ Sau đó, để configure cho project, ta làm theo các bước sau:
 
 - Chọn `All Modules` -> Chọn  `Kotlin compiler and the runtime version` bạn muốn trong dropdown và chọn `OK` để tiền hành configure
 
-! [](https://camo.githubusercontent.com/40e09ea98da3cdfcd504e6207c8c31706251daa3/687474703a2f2f692e696d6775722e636f6d2f495456576e70302e706e67)
+![](https://camo.githubusercontent.com/40e09ea98da3cdfcd504e6207c8c31706251daa3/687474703a2f2f692e696d6775722e636f6d2f495456576e70302e706e67)
 
 Khi đó, file `build.gradle` sẽ trông như thế này
 
