@@ -1,4 +1,4 @@
-# Bắt đầu với Android và Kotlin
+# Bắt đầu với Kotlin trên Android Studio
 
 Bài hướng dẫn này sẽ giúp bạn cài đặt và viết một Activity đầu tiên bằng Kotlin trên Android Studio
 
