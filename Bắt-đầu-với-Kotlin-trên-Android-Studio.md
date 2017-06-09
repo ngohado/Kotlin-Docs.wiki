@@ -1,6 +1,6 @@
-# Bắt đầu với Kotlin trên Android Studio
+# Bắt đầu với Android và Kotlin
 
-Bài hướng dẫn này sẽ giúp bạn cài đặt và viết một Activity đầu tiên bằng Kotlin trên Android Studio
+Bài hướng dẫn này sẽ giúp bạn cài đặt và chạy một ứng dụng Android đầu tiên bằng Kotlin trên Android Studio
 
 ## Cài đặt môi trường
 ### Android Studio
@@ -10,7 +10,23 @@ Android Studio được Google giới thiệu vào năm 2013. Android Studio đ�
 - Phiên bản ổn định: với phiên bản ổn định hiện nay là 2.3.3, để sử dụng được *kotlin*, ta cần cài đặt plugin cho Android Studio và cài đặt cho *kotlin*. Ta làm theo các bước sau: Chọn `Preferences (OSX)` hoặc `Settings (Windows/Linux) -> Plugins -> Browse Repositories`, gõ `Kotlin` để tìm Kotlin plugin. Chọn `Install` và tuân theo chỉ dẫn.
 
 - Phiên bản preview: phiên bản preview hiện tại là 3.0 đã cài đặt sẵn Kotlin plugin.
-Sau đó, để configure cho project, ta làm theo các bước sau:
+
+## Tạo một Project
+Với *kotlin*, việc tạo project so với tạo một project bằng *java* là không có gì khác biệt. Nếu chưa biết cách, hãy theo các hướng dẫn sau:
+- Chọn `Start a new Android Studio projcet` hoặc `File -> New Project`
+- Đặt tên cho project
+
+![](https://kotlinlang.org/assets/images/tutorials/kotlin-android/0-create-new-project.png)
+
+- Chọn các cài đặt cho project
+
+![](https://kotlinlang.org/assets/images/tutorials/kotlin-android/1-create-new-project.png)
+
+- Đặt tên cho Activity đầu tiên
+
+![](https://kotlinlang.org/assets/images/tutorials/kotlin-android/3-create-new-project.png)
+
+## Configure cho project
 - Chọn `Tools -> Kotlin -> Configure Kotlin Project`
 
 ![](https://camo.githubusercontent.com/f50b5048660039d0ecc7a50e5e565113305b5464/687474703a2f2f692e696d6775722e636f6d2f656665754264582e706e67)
