@@ -22,7 +22,7 @@ Note:
 - Cơ chế giúp *kotlin* tự xác định kiểu của biến gọi là Type inference, ngoài tự suy ra kiểu biến, cơ chế này còn sử dụng trong **single-expression function** (sẽ nói sau), làm cho boilerplate code giảm đi rất nhiều
 
 ## 2. Kiểu dữ liệu
-Everything trong *kotlin* đều là đối tượng, không còn dữ liệu kiểu nguyên thủy (primitive type) nữa. Điều này giúp cho mọi biến đều sử dụng được generic, gọi được các function, property hoặc có thể gán được bằng `null`
+Everything trong *kotlin* đều là đối tượng, không còn dữ liệu kiểu nguyên thủy (primitive type) nữa. Điều này giúp cho mọi biến đều sử dụng được generic, gọi được các function, property hoặc có thể gán được bằng null
 
 Tiếp theo, chúng ta sẽ nói về các kiểu dữ liệu trong *kotlin*:
 - numbers
