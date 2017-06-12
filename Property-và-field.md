@@ -1,6 +1,19 @@
-# Property và field
+# Property
 ## 1. Khai báo `property`
 Các `class` trong *Kotlin* có thể có các `property`. Chúng có thể khai báo là các biến - sử dụng từ khóa `var` hoặc các constant - sử dụng từ khóa `val`.
+**Java**
+
+```
+  class Address {
+    String name;
+    String street;
+    String city;
+    String state;
+    String zip;
+  }
+```
+
+**Kotlin**
 
 ```
   class Address {
@@ -100,12 +113,15 @@ Nếu bạn không quen (hoặc không thích) cách dùng `field` ở trên, b�
 
 ```
   private var _table: Map<String, Int>? = null
-  public val table: Map<String, Int>
+  public var table: Map<String, Int>
       get() {
           if (_table == null) {
               _table = HashMap() // Type parameters are inferred
           }
           return _table ?: throw AssertionError("Set to null by another thread")
+      }
+      set(value) {
+        _table = value
       }
 ```
 Trong VD trên, `property` mà chúng ta sử dụng để lưu dữ liệu là `_table` còn `table` chỉ là cách thức để chúng ta truy cập đến `_table`.
