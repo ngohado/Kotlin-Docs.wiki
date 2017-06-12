@@ -1,4 +1,4 @@
-# Property
+# Property và field
 ## 1. Khai báo `property`
 Các `class` trong *Kotlin* có thể có các `property`. Chúng có thể khai báo là các biến - sử dụng từ khóa `var` hoặc các constant - sử dụng từ khóa `val`.
 
