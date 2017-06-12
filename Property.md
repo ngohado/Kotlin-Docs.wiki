@@ -129,7 +129,7 @@ Bình thường, khi các `property` được khai báo trong class mà thuộc 
 class Teacher(var name: String, var age: Int) {
   lateinit var className: String
 }
-``
+```
 Yêu cầu để sử dụng được từ khóa `lateinit` là:
 - Phải sử dụng với `var property` được khai báo bên trong một class nhưng không phải là trong primary constructor. - `property` này không được có các hàm `getter/setter` tự định nghĩa mà phải dùng các hàm mặc định
 - Kiểu của các `property` này phải là non-null và không thể là kiểu dữ liệu nguyên thủy(Int, Float,Char, Boolean...)
