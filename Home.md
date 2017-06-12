@@ -12,6 +12,7 @@ Tài liệu được xây dựng bởi [Hoa Anh Tú](https://github.com/srinnix1
 - [Function trong kotlin](https://github.com/ngohado/Kotlin-Docs/wiki/Function)
 - [Sử dụng lambda trong kotlin](https://github.com/ngohado/Kotlin-Docs/wiki/Basic)
 - [Bắt đầu với kotlin trên Android Studio](https://github.com/ngohado/Kotlin-Docs/wiki/Getting-started-with-Kotlin-in-Android-Studio)
+
 *Các phần tiếp theo sẽ được cập nhật*
 
 ## Tài liệu tham khảo
