@@ -25,7 +25,21 @@ Các `class` trong *Kotlin* có thể có các `property`. Chúng có thể khai
     var zip: String = ...
   }
 ```
-Để sử dụng các `property` này, chúng ta chỉ cần access đến chúng bằng tên, tương tự như trong *Java*:
+Để sử dụng các `property` này, chúng ta chỉ cần access đến chúng bằng tên, hoặc bằng các hàm `getter/setter` như trong *Java*
+
+**Java**
+
+```
+  public Address copyAddress(Address address) {
+    Address result = new Address();
+    result.setName(address.getName());
+    result.setStreet(address.getStreet());
+    //....
+    return result;
+  }
+```
+
+**Kotlin**
 
 ```
   fun copyAddress(address: Address): Address {
