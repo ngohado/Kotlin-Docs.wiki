@@ -660,3 +660,15 @@ Nếu `this` không có label chỉ định đối tượng chỉ vào, `this` t
       }
   }
 ```
+
+## 10. Package
+Package cho phép chúng ta chia nhỏ code bằng namspace. Bất kỳ file nào cũng có thể bắt đầu bằng việc khai báo một package
+
+```
+  package com.packt.myproject
+  class Foo
+  fun bar(): String = "bar"
+```
+Ở đây, tất cả các nội dung(VD: class, function...) đều thuộc package đã được khai báo. Bởi vậy, **fully qualified name (FQN)** của các thành phần trong đó tương ứng là: `com.packt.myproject.Foo` là tên của class `Foo`, `com.packt.myproject.bar` là tên của function `bar`.
+
+Nếu package không được khai báo, các thành phần trong file đó sẽ thuộc về `root package`.
