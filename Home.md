@@ -8,6 +8,7 @@
 Tài liệu được xây dựng bởi [Hoa Anh Tú](https://github.com/srinnix1395) và [Ngô Hải Đoàn](https://github.com/ngohado).
 
 ## Nội dung
+### 09/06/2017
 - [Kotlin cơ bản](https://github.com/ngohado/Kotlin-Docs/wiki/Basic)
 - [Function trong kotlin](https://github.com/ngohado/Kotlin-Docs/wiki/Function)
 - [Sử dụng lambda trong kotlin](https://github.com/ngohado/Kotlin-Docs/wiki/Basic)
