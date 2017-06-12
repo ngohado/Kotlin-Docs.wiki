@@ -1,4 +1,4 @@
-# Class và kế thừa (inheritance)
+# Class và sự thừa kế (inheritance)
 
 ## Class
 
@@ -19,7 +19,7 @@ class Invoice {
 
 Ta thấy dòng code khai báo class `Invoice` trong `Kotlin` không xác định `visibility modifier`(`access modifier`) cho class, tuy nhiên trong `Kotlin` nếu ta không xác định `visibility modifier` cho class, thì mặc định sẽ là `public`.
 
-Nếu một class không có body, không có bất kì một param nào t có thể khai báo như sau, không cần dấu `{}`
+Nếu một class không có body, không có bất kì một param nào ta có thể khai báo như sau, không cần dấu `{}`
 ```
 class Empty
 ```
@@ -34,7 +34,7 @@ class Person constructor(firstName: String) {
 }
 ```
 
-Nếu như `primary constructor` không có bất kì một `visibility modifier` hoặc `annotation` thì từ khóa constructor có thể bỏ:
+Nếu như `primary constructor` không có bất kì một `visibility modifier` hoặc `annotation` thì từ khóa `constructor` có thể bỏ:
 ```
 class Person(firstName: String) {
 }
@@ -54,7 +54,7 @@ class Customer(name: String) {
 }
 ```
 
-**Chú ý:** Các param của primary constructor nếu khai báo `name: String`, nó chỉ được sử dụng trong các block `init{...}` và để khởi tạo các property trong body class , không thể sử dụng trong các `function` trong class hoặc các `instance` của class đó:
+**Chú ý:** Các param của primary constructor nếu khai báo `name: String`, nó chỉ được sử dụng trong các block `init{...}` và để khởi tạo các property trong body class , không thể sử dụng trong các `function` của class hoặc các `instance` của class đó:
 ```
 class Customer(name: String) {
     val customerKey = name.toUpperCase()
@@ -65,7 +65,7 @@ class Customer(name: String) {
 }
 ```
 
-Do đó để coi các param của `primary constructor` như một property trong class, ta thêm `var` hoặc `val` cho các param của `primary constructor`:
+Do đó để coi các param của `primary constructor` như một `property` trong class, ta thêm `var` hoặc `val` cho các param của `primary constructor`:
 ```
 class Person(val firstName: String, val lastName: String, var age: Int) {
     // ...
@@ -83,7 +83,7 @@ class Person {
 }
 ```
 
-Nếu như class có primary constructor thì mỗi secondary constructor phải khới tạo giá trị cho primary constructor bằng cách gọi primary constructor một cách gián tiếp hoặc trực tiếp:
+Nếu như class có `primary constructor` thì mỗi `secondary constructor` phải khởi tạo giá trị cho `primary constructor` bằng cách gọi `primary constructor` một cách gián tiếp hoặc trực tiếp:
 ```
 class Invoice(id: Int ) {
 
@@ -100,7 +100,7 @@ class Invoice(id: Int ) {
 }
 ```
 
-Nếu như một class không tạo ra bất kì một `constructor` nào (`primary` và `secondary`) thì mặc định `Kotlin` sẽ tạo ra một `primary constructor` 0 param và `visibility modifier` là `public`, nếu ta không muốn ai sử dụng constructor đó (đồng nghĩa với việc không tạo ra bất kì một instance nào của class đó) thì ta thêm `visibility modifier` `private` trước `primary constructor` không tham số:
+Nếu như một class không tạo ra bất kì một `constructor` nào (`primary` và `secondary`) thì mặc định `Kotlin` sẽ tạo ra một `primary constructor` 0 param và `visibility modifier` là `public`, nếu ta không muốn ai sử dụng constructor đó (đồng nghĩa với việc không tạo ra bất kì một instance nào của class đó) thì ta thêm `visibility modifier` là `private` trước `primary constructor` không tham số:
 ```
 class DontCreateMe private constructor () {
 }
@@ -128,12 +128,12 @@ Tạo instance cho nested class sẽ được trình bày trong phần **Nested 
 
 ## Kế thừa (Inheritance)
 
-Khác với `Java`, mọi class đều ngầm hiểu là kế thừa từ lớp cha `Object`, còn ở trong Kotlin các class sẽ được hiểu là kết thừa từ lớp cha `Any`
+Khác với `Java`, mọi class đều ngầm hiểu là kế thừa từ lớp cha `Object`, còn ở trong Kotlin các class sẽ được hiểu là kế thừa từ lớp cha `Any`
 ```
 class Example // Implicitly inherits from Any
 ```
 
-Lưu ý ở đây `Any` không phải là `Object`, vì `Any` chỉ có những function là `equals()`, `hashCode()` và `toString()`.
+Lưu ý ở đây `Any` không phải là `Object`, vì `Any` không có bất cứ một function nào khác ngoài các function là `equals()`, `hashCode()` và `toString()`.
 
 Để thực hiện kế thừa ta khai báo tên class cha sau tên dấu `:`:
 ```
@@ -150,7 +150,7 @@ open class Base(p: Int) {
 class Derived(p: Int) : Base(p, "Hello")
 ```
 
-Ở đây class `Derived` kế thừa class `Base`. Ở đây class `Derived` có `primary constructor`, do đó khi thực hiện kế thừa thừa phải khởi tạo giá trị cho các param của `primary constructor` hoặc `secondary constructor` class cha ngay sau tên class cha.
+Ở đây class `Derived` kế thừa class `Base`. Class `Derived` có `primary constructor`, do đó khi thực hiện kế thừa phải khởi tạo giá trị cho các param của `primary constructor` hoặc `secondary constructor` class cha ngay sau tên class cha.
 
 Nếu class thực hiện kế thừa (ví dụ như `Derived`) không có `primary constructor`, ta có thể thực hiện khởi tạo các giá trị param của `primary constructor` hoặc `secondary constructor` class cha qua các `secondary constructor` của class thực hiện kế thừa bằng từ khóa `super`:
 ```
@@ -165,7 +165,7 @@ class MyView : View {
 
 ### Overriding method
 
-Tương tự với `Java` các class con trong `Kotlin` có thể `override` lại các function của class cha, với điều kiện function đó của class cha phải được khai báo với từ khóa `open`. Khác với `Java` khi `override` method ta có thể khồng cần annotation Override, tuy nhiên trong Kotlin thì nhất định phải xác định nó bằng từ khóa `override`:
+Tương tự với `Java` các class con trong `Kotlin` có thể `override` lại các function của class cha, với điều kiện function đó của class cha phải được khai báo với từ khóa `open`. Khác với `Java` khi `override` method ta có thể khồng cần `annotation` `@Override`, tuy nhiên trong Kotlin thì nhất định phải xác định nó bằng `annotation` `override`:
 ```
 open class Base {
     open fun v() {}
