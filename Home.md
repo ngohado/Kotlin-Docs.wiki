@@ -14,7 +14,7 @@ Tài liệu được xây dựng bởi [Hoa Anh Tú](https://github.com/srinnix1
 - [Sử dụng lambda trong kotlin](https://github.com/ngohado/Kotlin-Docs/wiki/Basic)
 - [Bắt đầu với kotlin trên Android Studio](https://github.com/ngohado/Kotlin-Docs/wiki/Getting-started-with-Kotlin-in-Android-Studio)
 ### 12/06/2017
-- [Property](https://github.com/ngohado/Kotlin-Docs/wiki/Property)
+- [Property và field](https://github.com/ngohado/Kotlin-Docs/wiki/Property)
 
 *Các phần tiếp theo sẽ được cập nhật*
 
