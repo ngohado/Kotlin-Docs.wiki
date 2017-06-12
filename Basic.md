@@ -662,7 +662,7 @@ Nếu `this` không có label chỉ định đối tượng chỉ vào, `this` t
 ```
 
 ## 10. Package
-Package cho phép chúng ta chia nhỏ code bằng namspace. Bất kỳ file nào cũng có thể bắt đầu bằng việc khai báo một package
+Package cho phép chúng ta chia nhỏ code bằng namespace. Bất kỳ file nào cũng có thể bắt đầu bằng việc khai báo một package
 
 ```
   package com.packt.myproject
