@@ -1,4 +1,7 @@
 # Class và sự thừa kế (inheritance)
+## Nội dung:
+- [Class](https://github.com/ngohado/Kotlin-Docs/wiki/Class-v%C3%A0-k%E1%BA%BF-th%E1%BB%ABa#class)
+- [Kế thừa (Inheritance)](https://github.com/ngohado/Kotlin-Docs/wiki/Class-v%C3%A0-k%E1%BA%BF-th%E1%BB%ABa#k%E1%BA%BF-th%E1%BB%ABa-inheritance)
 
 ## Class
 
