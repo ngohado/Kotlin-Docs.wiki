@@ -1,3 +1,15 @@
+## Nội dung
+- [Val và var](https://github.com/ngohado/Kotlin-Docs/wiki/Basic#1-val-v%C3%A0-var)
+- [Kiểu dữ liệu](https://github.com/ngohado/Kotlin-Docs/wiki/Basic#2-ki%E1%BB%83u-d%E1%BB%AF-li%E1%BB%87u)
+- [Null safety](https://github.com/ngohado/Kotlin-Docs/wiki/Basic#3-null-safety)
+- [Toán tử so sánh](https://github.com/ngohado/Kotlin-Docs/wiki/Basic#4-to%C3%A1n-t%E1%BB%AD-so-s%C3%A1nh)
+- [Check kiểu và casting](https://github.com/ngohado/Kotlin-Docs/wiki/Basic#5-check-ki%E1%BB%83u-v%C3%A0-casting)
+- [Cấu trúc điều khiển](https://github.com/ngohado/Kotlin-Docs/wiki/Basic#6-c%E1%BA%A5u-tr%C3%BAc-%C4%91i%E1%BB%81u-khi%E1%BB%83n)
+- [Visibility modifier](https://github.com/ngohado/Kotlin-Docs/wiki/Basic#7-visibility-modifier)
+- [Khởi tạo một lớp](https://github.com/ngohado/Kotlin-Docs/wiki/Basic#8-kh%E1%BB%9Fi-t%E1%BA%A1o-m%E1%BB%99t-l%E1%BB%9Bp)
+- [Biểu thức This](https://github.com/ngohado/Kotlin-Docs/wiki/Basic#9-bi%E1%BB%83u-th%E1%BB%A9c-this)
+- [Package](https://github.com/ngohado/Kotlin-Docs/wiki/Basic#10-package)
+
 ## 1. Val và var
 Trong *Java* chúng ta khai báo biến như vầy:
 ```
