@@ -20,6 +20,7 @@ Tài liệu được xây dựng bởi [Hoa Anh Tú](https://github.com/srinnix1
 - [Interfaces](https://github.com/ngohado/Kotlin-Docs/wiki/Inteface)
 - [Data class](https://github.com/ngohado/Kotlin-Docs/wiki/Data-class)
 - [Nested class](https://github.com/ngohado/Kotlin-Docs/wiki/Nested-class)
+- [Visibility Modifiers](https://github.com/ngohado/Kotlin-Docs/wiki/Visibility-Modifiers)
 
 *Các phần tiếp theo sẽ được cập nhật*
 
