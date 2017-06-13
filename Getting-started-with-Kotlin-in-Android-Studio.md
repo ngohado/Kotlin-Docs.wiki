@@ -1,5 +1,3 @@
-# Bắt đầu với Android và Kotlin
-
 Bài hướng dẫn này sẽ giúp bạn cài đặt và chạy một ứng dụng Android đầu tiên bằng Kotlin trên Android Studio
 
 ## Cài đặt môi trường
