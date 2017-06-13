@@ -1,5 +1,3 @@
-# Kotlin basic
-
 ## 1. Val và var
 Trong *Java* chúng ta khai báo biến như vầy:
 ```
