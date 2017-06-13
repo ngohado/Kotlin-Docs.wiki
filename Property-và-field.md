@@ -1,3 +1,12 @@
+## Nội dung
+- [Khai báo property](https://github.com/ngohado/Kotlin-Docs/wiki/Property-v%C3%A0-field#1-khai-b%C3%A1o-property)
+- [Các hàm getter/setter](https://github.com/ngohado/Kotlin-Docs/wiki/Property-v%C3%A0-field#2-c%C3%A1c-h%C3%A0m-gettersetter)
+- [Backing field](https://github.com/ngohado/Kotlin-Docs/wiki/Property-v%C3%A0-field#3-backing-field)
+- [Backing property](https://github.com/ngohado/Kotlin-Docs/wiki/Property-v%C3%A0-field#4-backing-property)
+- [Compile-time constant](https://github.com/ngohado/Kotlin-Docs/wiki/Property-v%C3%A0-field#5-compile-time-constant)
+- [Late-initialized property (Khởi tạo chậm các thuộc tính)](https://github.com/ngohado/Kotlin-Docs/wiki/Property-v%C3%A0-field#6-late-initialized-property-kh%E1%BB%9Fi-t%E1%BA%A1o-ch%E1%BA%ADm-c%C3%A1c-thu%E1%BB%99c-t%C3%ADnh)
+- [Overriding property (Ghi đè các property)](https://github.com/ngohado/Kotlin-Docs/wiki/Property-v%C3%A0-field#7-overriding-property-ghi-%C4%91%C3%A8-c%C3%A1c-property)
+
 ## 1. Khai báo `property`
 Các `class` trong *Kotlin* có thể có các `property`. Chúng có thể khai báo là các biến - sử dụng từ khóa `var` hoặc các constant - sử dụng từ khóa `val`.
 
