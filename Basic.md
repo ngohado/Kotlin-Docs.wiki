@@ -617,12 +617,7 @@ Trong *Java*, để định nghĩa khả năng truy cập của các property, f
 -	`internal`
 -	`protected`
 -	`private`
-
-**Note:** khi không có modifier nào được chỉ định, modifier mặc định là `public`.
--	`public`: tương tự như trong Java
--	`internal`: ta cần làm quen với khái niệm module. Từ khóa internal cho phép các property, function chỉ được truy cập từ các class, function trong cùng module
--	`protected`: chỉ được khai báo với function hoặc property bên trong class, interface. Tương tự như trong Java
--	`private`: tương tự như trong Java
+Để hiểu chi tiết hơn, hãy xem [Visibility modifier](https://github.com/ngohado/Kotlin-Docs/wiki/Visibility-Modifiers)
 
 ## 8. Khởi tạo một lớp
 Trong *Java*, để khởi tạo một class, ta sử dụng từ khóa `new`, với *Kotlin*. Function tạo được gọi như một function bình thường
