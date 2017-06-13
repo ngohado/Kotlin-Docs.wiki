@@ -1,6 +1,10 @@
-Bài hướng dẫn này sẽ giúp bạn cài đặt và chạy một ứng dụng Android đầu tiên bằng Kotlin trên Android Studio
+Bài hướng dẫn này sẽ giúp bạn cài đặt và chạy một ứng dụng Android đầu tiên bằng Kotlin trên Android Studio:
+- [Cài đặt môi trường](https://github.com/ngohado/Kotlin-Docs/wiki/Getting-started-with-Kotlin-in-Android-Studio#c%C3%A0i-%C4%91%E1%BA%B7t-m%C3%B4i-tr%C6%B0%E1%BB%9Dng)
+- [Configure cho project](https://github.com/ngohado/Kotlin-Docs/wiki/Getting-started-with-Kotlin-in-Android-Studio#configure-cho-project)
+- [Viết Acitivty bằng kotlin đầu tiên](https://github.com/ngohado/Kotlin-Docs/wiki/Getting-started-with-Kotlin-in-Android-Studio#vi%E1%BA%BFt-acitivty-b%E1%BA%B1ng-kotlin-%C4%91%E1%BA%A7u-ti%C3%AAn)
+- [Chạy ứng dụng](https://github.com/ngohado/Kotlin-Docs/wiki/Getting-started-with-Kotlin-in-Android-Studio#ch%E1%BA%A1y-%E1%BB%A9ng-d%E1%BB%A5ng)
 
-## Cài đặt môi trường
+## 1. Cài đặt môi trường
 ### Android Studio
 Android Studio được Google giới thiệu vào năm 2013. Android Studio được xây dựng dựa trên Intelliji IDEA - một Java IDE được xây dựng bởi JetBrains, cũng là công ty tạo ra *kotlin*. Kotlin teams cũng đã xây dựng các plugin cho Eclipse. Tuy nhiên, việc hỗ trợ không thể hoàn hảo được so với Android Studio. Bởi vậy, nếu bạn chưa cài đặt Android Studio, hãy cài đặt tại đây [Android Studio bản stable](https://developer.android.com/studio/index.html) hoặc [Android Studio bản preview ](https://developer.android.com/studio/preview/index.html)
 
@@ -24,7 +28,7 @@ Với *kotlin*, việc tạo project so với tạo một project bằng *java* 
 
 ![](https://kotlinlang.org/assets/images/tutorials/kotlin-android/3-create-new-project.png)
 
-## Configure cho project
+## 2. Configure cho project
 - Chọn `Tools -> Kotlin -> Configure Kotlin Project`
 
 ![](https://camo.githubusercontent.com/f50b5048660039d0ecc7a50e5e565113305b5464/687474703a2f2f692e696d6775722e636f6d2f656665754264582e706e67)
@@ -80,7 +84,7 @@ repositories {
 
 Chọn `Sync` để tiền hành configure bằng Gradle
 
-## Viết Acitivty bằng kotlin đầu tiên
+## 3. Viết Acitivty bằng kotlin đầu tiên
 Nếu bạn đã có file Activity bằng *java*, bạn có thể convert từ *java* sang *kotlin* bằng cách tạo một file kotlin với đuôi `.kt`. Khi đó, chỉ cần copy và paste code *java* vào file này, Android Studio sẽ có suggestion convert từ *java* sang *kotlin*. Nếu bạn muốn tạo một file Activity bằng *kotlin*, chọn `New -> Kotlin File/Class` -> Gõ tên của file `KotlinActivity` và chọn `Kind` Class. Từ đó, viết một activity như thế này
 
 ```
@@ -98,7 +102,7 @@ Nếu bạn đã có file Activity bằng *java*, bạn có thể convert từ *
   }
 ```
 
-## Chạy ứng dụng
+## 4. Chạy ứng dụng
 Sau các bước cài đặt trước, ứng dụng hiện tại đã có thể chạy trên các thiết bị. Phần này giống hệt với cách chạy các ứng dụng viết bằng *java*.
 
  *Kotlin* có dung lượng khá nhỏ: thư viện có dung lượng xấp xỉ 859KB (ver 1.1.2-2). Tức là *kotlin* chỉ thêm một #xíu dung lượng cho file .apk
