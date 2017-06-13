@@ -1,10 +1,28 @@
 ## Nội dung:
-- [Giới thiệu](https://github.com/ngohado/Kotlin-Docs/wiki/Nested-class#1-gi%E1%BB%9Bi-thi%E1%BB%87u)
-- [Anonymous inner class (Lớp con vô danh)](https://github.com/ngohado/Kotlin-Docs/wiki/Nested-class#2-inner-class)
-- [Inner class](https://github.com/ngohado/Kotlin-Docs/wiki/Nested-class#3-anonymous-inner-class-l%E1%BB%9Bp-con-v%C3%B4-danh)
+- [Giới thiệu]()
+- [Anonymous inner class (Lớp con vô danh)]()
+- [Inner class]()
 
 ## 1. Giới thiệu
-Class có thể lồng bên trong một class khác:
+Trong *Java* ta có thể viết một class bên trong thân của một class khác:
+
+**Java**
+
+```
+  class Outer {
+    private int bar = 1;
+
+    class Nested{
+      public int foo(){
+        return bar;
+      }
+    }
+  }
+```
+
+Với *Kotlin*, ta cũng có thể làm tương tự:
+
+**Kotlin**
 
 ```
   class Outer {
@@ -16,6 +34,7 @@ Class có thể lồng bên trong một class khác:
 
   val demo = Outer.Nested().foo() // == 2
 ```
+Tuy nhiên, khi khai báo như trên, trong *Kotlin*, class `Nested` sẽ không thể truy cập đến các phần tử của class `Outer` chứa nó như trong *Java*. Để làm được điều đó, ta cần sử dụng từ khóa `inner` trong *Kotlin*.
 
 ## 2. Inner class
 Một class có thể được khai báo với từ khóa `inner` có thể truy cập đến các phần tử của class chứa nó. Inner class mang một tham chiếu đến một đối tượng của class chứa nó:
