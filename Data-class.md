@@ -1,3 +1,8 @@
+## Nội dung
+- [Giới thiệu](https://github.com/ngohado/Kotlin-Docs/wiki/Data-class#1-gi%E1%BB%9Bi-thi%E1%BB%87u)
+- [Function copy()](https://github.com/ngohado/Kotlin-Docs/wiki/Data-class#2-function-copy)
+- [Data class và Destructuring Declaration](https://github.com/ngohado/Kotlin-Docs/wiki/Data-class#3-data-class-v%C3%A0-destructuring-declaration)
+
 ## 1. Giới thiệu
 Trong một ứng dụng, ta cần phải định nghĩa rất nhiều các class chỉ nhằm mục đích lưu trữ dữ liệu. Với *Java*, việc khai báo các class như thế khá là mất thời gian:
 
