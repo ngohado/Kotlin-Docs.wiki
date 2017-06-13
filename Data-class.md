@@ -1,4 +1,3 @@
-# Data Class
 ## 1. Giới thiệu
 Trong một ứng dụng, ta cần phải định nghĩa rất nhiều các class chỉ nhằm mục đích lưu trữ dữ liệu. Với *Java*, việc khai báo các class như thế khá là mất thời gian:
 
