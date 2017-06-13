@@ -1,7 +1,7 @@
 ## Nội dung:
-- [Giới thiệu]()
-- [Anonymous inner class (Lớp con vô danh)]()
-- [Inner class]()
+- [Giới thiệu](https://github.com/ngohado/Kotlin-Docs/wiki/Nested-class#1-gi%E1%BB%9Bi-thi%E1%BB%87u)
+- [Anonymous inner class (Lớp con vô danh)](https://github.com/ngohado/Kotlin-Docs/wiki/Nested-class#2-inner-class)
+- [Inner class](https://github.com/ngohado/Kotlin-Docs/wiki/Nested-class#3-anonymous-inner-class-l%E1%BB%9Bp-con-v%C3%B4-danh)
 
 ## 1. Giới thiệu
 Class có thể lồng bên trong một class khác:
