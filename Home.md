@@ -16,6 +16,8 @@ Tài liệu được xây dựng bởi [Hoa Anh Tú](https://github.com/srinnix1
 ### 12/06/2017
 - [Property và field](https://github.com/ngohado/Kotlin-Docs/wiki/Property)
 - [Class và kế thừa](https://github.com/ngohado/Kotlin-Docs/wiki/Class-v%C3%A0-k%E1%BA%BF-th%E1%BB%ABa)
+### 13/06/2017
+- [Interfaces](https://github.com/ngohado/Kotlin-Docs/wiki/Inteface)
 
 *Các phần tiếp theo sẽ được cập nhật*
 
