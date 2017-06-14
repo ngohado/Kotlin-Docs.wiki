@@ -269,12 +269,12 @@ Trong trường hợp này, nếu biến e null, kết quả trả về sẽ là
 ```
 Trong trường hợp này, nếu user null hoặc name null, giá trị trả về cho length là null. Nếu tất cả không null, length khi này mới có giá trị.
 
-Để thực hiện việc gì chỉ với các giá trị khác null, ta có thể sử dụng function `let`
+Để thực hiện việc gì chỉ với các giá trị khác null, ta có thể sử dụng toán tử `?.` và các hàm `apply`, `let`...
 
 ```
   val listWithNulls: List<String?> = listOf("A", null)
   for (item in listWithNulls) {
-      item?.let { println(it) } // prints A and trừ các giá trị null
+      item?.let { println(it) } // chỉ thực hiện với các giá trị khác null
   }
 ```
 
