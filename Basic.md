@@ -366,7 +366,7 @@ Trong Java, nếu việc cast không thành công, sẽ có một exception có 
 Để tránh việc exception được bắn ra, *Kotlin* cung cấp `as?`
 
 ```
-  val s4: String? = s5 as String
+  val s4: String? = s5 as? String
 ```
 s4 sẽ có giá trị của s5 nếu s5 không null, ngược lại, s4 = null.
 
