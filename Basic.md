@@ -364,7 +364,7 @@ Sử dụng toán tử `as`
 ```
 
 #### Unsafe cast
-Trong Java, nếu việc cast không thành công, sẽ có một exception có thể được throw: `ClassCastException`.Với giá trị null, đối tượng không thể cast thành đối tượng nào không phải là nullable. Nếu y = null trong trường hợp trên, sẽ có exception được bắn ra. Để cast được, Kotlin cung cấp như sau
+Trong Java, nếu việc cast không thành công, sẽ có một exception có thể được throw: `ClassCastException`. Đối tượng có kiểu nullable không thể cast thành đối tượng non-null. Nếu y = null trong trường hợp trên, sẽ có exception được bắn ra. Để cast được, Kotlin cung cấp như sau
 
 ```
   val t:String? = null as String?
