@@ -21,6 +21,8 @@ Tài liệu được xây dựng bởi [Hoa Anh Tú](https://github.com/srinnix1
 - [Data class](https://github.com/ngohado/Kotlin-Docs/wiki/Data-class)
 - [Nested class](https://github.com/ngohado/Kotlin-Docs/wiki/Nested-class)
 - [Visibility Modifiers](https://github.com/ngohado/Kotlin-Docs/wiki/Visibility-Modifiers)
+### 15/06/2017
+- [Collection](https://github.com/ngohado/Kotlin-Docs/wiki/Collection)
 
 *Các phần tiếp theo sẽ được cập nhật*
 
