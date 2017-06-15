@@ -249,7 +249,7 @@ Lớp đại diện cho mảng trong *Kotlin* là `Array`. Việc truy cập và
 -	Java code gây ra
 -	1 trường hợp chưa hiểu
 
-Mặc định, kiểu của biến là non-null, để khai báo một biến kiểu nullable, ta sử dụng ?
+Mặc định, kiểu của biến là non-null. Để khai báo một biến kiểu nullable, ta sử dụng `?`
 
 ```
   var e: String? = null
