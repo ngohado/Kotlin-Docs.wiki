@@ -19,6 +19,7 @@ Trong *Java* chúng ta khai báo biến như vầy:
   final String u = "hi"; //khai báo một constant
 ```
 Với *Kotlin*, chúng ta có từ khóa `var` để khai báo biến và `val` để khai báo một constant, cú pháp sẽ là:
+
 ```
   var s: String
   s = "hello"
@@ -51,6 +52,7 @@ Note: character không được coi là kiểu số trong *Kotlin*
 
 #### Constant literal
 Tương tự như trong *Java*, *Kotlin* cũng có các constant literal để xác định kiểu dữ liệu cho các số:
+
 ```
   val int = 123
   val long = 123456L
@@ -62,6 +64,7 @@ Tương tự như trong *Java*, *Kotlin* cũng có các constant literal để x
 
 #### Dấu gạch ngang '\_'
 Từ *Kotlin* 1.1, khi sử dụng một số có nhiều chữ số, ta có thể sử dụng dấu gạch ngang để code dễ đọc hơn
+
 ```
 val million = 1_000_000
 val billion = 1_000_000_000L
@@ -104,6 +107,7 @@ Toán tử `==` trả về `true` nếu 2 biến không null và có giá trị 
 
 #### Explicity conversion (Chuyển đổi kiểu tường minh)
 Trong *Java*, khi muốn convert một biến có kiểu dữ liệu nhỏ hơn sang kiểu lớn hơn, ta chỉ cần gán biến đó cho một biến khác với kiểu dữ liệu ta muốn convert
+
 ```
   byte b = 1;
   int a = b; // ngon
@@ -161,6 +165,7 @@ Lớp đại diện cho kiểu Boolean trong *Kotlin* là `Boolean`. Boolean có
 
 ### d. String
 Đại diện cho string trong *Kotlin* là lớp `String`. String là kiểu immutable. Thành phần của string là các character, có thể truy cập bằng cách dùng `[]`
+
 **Java**
 
 ```
@@ -193,7 +198,9 @@ val s1 = "hello\n"
 
 #### String template
 *Kotlin* cho phép truyền biến vào string bằng cách sử dụng từ khóa `${}`
+
 **Java**
+
 ```
   int result = 3;
   String s = "Kết quả là " + result;
@@ -241,6 +248,7 @@ Lớp đại diện cho mảng trong *Kotlin* là `Array`. Việc truy cập và
 -	Sử dụng toán tử !! (sẽ được nói sau)
 -	Java code gây ra
 -	1 trường hợp chưa hiểu
+
 Mặc định, kiểu của biến là non-null, để khai báo một biến kiểu nullable, ta sử dụng ?
 
 ```
