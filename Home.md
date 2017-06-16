@@ -25,6 +25,7 @@ Tài liệu được xây dựng bởi [Hoa Anh Tú](https://github.com/srinnix1
 - [Collection](https://github.com/ngohado/Kotlin-Docs/wiki/Collection)
 ### 16/06/2017
 - [Enum classes](https://github.com/ngohado/Kotlin-Docs/wiki/Enum-Classes)
+- [Overloading operator (Nạp chồng toán tử)](https://github.com/ngohado/Kotlin-Docs/wiki/Overloading-operator-(N%E1%BA%A1p-ch%E1%BB%93ng-to%C3%A1n-t%E1%BB%AD))
 
 *Các phần tiếp theo sẽ được cập nhật*
 
