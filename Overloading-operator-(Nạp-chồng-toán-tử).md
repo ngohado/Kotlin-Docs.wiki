@@ -1,8 +1,8 @@
 ## Nội dung
--
--
--
--
+- [Giới thiệu](https://github.com/ngohado/Kotlin-Docs/wiki/Overloading-operator#1-gi%E1%BB%9Bi-thi%E1%BB%87u)
+- [Toán tử một ngôi](https://github.com/ngohado/Kotlin-Docs/wiki/Overloading-operator#2-to%C3%A1n-t%E1%BB%AD-m%E1%BB%99t-ng%C3%B4i)
+- [Toán tử 2 ngôi](https://github.com/ngohado/Kotlin-Docs/wiki/Overloading-operator#3-to%C3%A1n-t%E1%BB%AD-2-ng%C3%B4i)
+- [Infix notation(trung tố)](https://github.com/ngohado/Kotlin-Docs/wiki/Overloading-operator#4-infix-notation-trung-t%E1%BB%91)
 
 ## 1. Giới thiệu
 *Kotlin* cho phép người dùng có thể tự định nghĩa cách implement của các toán tử với mỗi loại dữ liệu. Các toán tử có các ký hiệu cố định ( `*`, `+`, ...) và thứ tự ưu tiên cố định. Để implement một toán tử, chúng ta sẽ phải định nghĩa các function ([member function](https://github.com/ngohado/Kotlin-Docs/wiki/Function#function-scope) hoặc [extension function](https://github.com/ngohado/Kotlin-Docs/wiki/Function#5extension-functions)) với tên function cố định, tương ứng với toán tử mà chúng ta sẽ implement. Để overload các operator, ta sử dụng từ khóa `operator`.
