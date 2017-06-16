@@ -153,6 +153,18 @@ VD: đối tượng đơn hàng `Order` gồm nhiều các hóa đơn, ta overlo
 
 Dấu ngoặc tròn `()` sẽ gọi đến các hàm `invoke` tùy theo số lượng đối truyền vào
 
+VD: overload function `invoke()` để tính tổng tiền của hóa đơn:
+
+```
+  operator fun invoke(): Int {
+    return quantity * cost
+  }
+
+  var a: Bill = (2, 10)
+  print(a()) // 20
+  print(a.invoke()) //20
+```
+
 ### Toán tử tăng và gán
 
 | Biểu thức     | function tương ứng |
