@@ -14,7 +14,7 @@ Tài liệu được xây dựng bởi [Hoa Anh Tú](https://github.com/srinnix1
 - [Sử dụng lambda trong kotlin](https://github.com/ngohado/Kotlin-Docs/wiki/Lambdas)
 - [Bắt đầu với kotlin trên Android Studio](https://github.com/ngohado/Kotlin-Docs/wiki/Getting-started-with-Kotlin-in-Android-Studio)
 ### 12/06/2017
-- [Property và field](https://github.com/ngohado/Kotlin-Docs/wiki/Property)
+- [Property và field](https://github.com/ngohado/Kotlin-Docs/wiki/Property-v%C3%A0-field)
 - [Class và kế thừa](https://github.com/ngohado/Kotlin-Docs/wiki/Class-v%C3%A0-k%E1%BA%BF-th%E1%BB%ABa)
 ### 13/06/2017
 - [Interfaces](https://github.com/ngohado/Kotlin-Docs/wiki/Inteface)
@@ -23,6 +23,8 @@ Tài liệu được xây dựng bởi [Hoa Anh Tú](https://github.com/srinnix1
 - [Visibility Modifiers](https://github.com/ngohado/Kotlin-Docs/wiki/Visibility-Modifiers)
 ### 15/06/2017
 - [Collection](https://github.com/ngohado/Kotlin-Docs/wiki/Collection)
+### 16/06/2017
+- [Enum classes](https://github.com/ngohado/Kotlin-Docs/wiki/Enum-Classes)
 
 *Các phần tiếp theo sẽ được cập nhật*
 
