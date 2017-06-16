@@ -11,7 +11,7 @@
 ### Toán tử một ngôi tiền tố
 
 
-| biểu thức | function tương ứng|  
+| Biểu thức | function tương ứng|  
 | :-----:   |:-----------------:|
 | +a        | a.unaryPlus()     |
 | -a        | a.unaryMinus()    |   
@@ -39,7 +39,7 @@ Sau khi định nghĩa lại toán tử `-`, Đối tượng `Point` từ bây g
 
 ### Toán tử một ngôi hậu tố/ tiền tố `++`, `--`
 
-| Biểu thứcode   | function tương ứng |
+| Biểu thức      | function tương ứng |
 | :------------: | :-----------------:|
 | a++            | a.inc()            |
 | a--            | a.dec()            |
