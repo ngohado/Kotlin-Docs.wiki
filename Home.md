@@ -29,6 +29,8 @@ Tài liệu được xây dựng bởi [Hoa Anh Tú](https://github.com/srinnix1
 
 ### 19/6/2017
 - [Range](https://github.com/ngohado/Kotlin-Docs/wiki/Range)
+- [Gọi Java code từ Kotlin](https://github.com/ngohado/Kotlin-Docs/wiki/G%E1%BB%8Di-Java-code-t%E1%BB%AB-Kotlin)
+- [Idioms](https://github.com/ngohado/Kotlin-Docs/wiki/Idioms)
 
 *Các phần tiếp theo sẽ được cập nhật*
 
