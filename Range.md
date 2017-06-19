@@ -1,7 +1,7 @@
 ## Nội dung
-- [Giới thiệu]()
-- [Cách hoạt động]()
-- [Các function hữu ích]
+- [Giới thiệu](https://github.com/ngohado/Kotlin-Docs/wiki/Range#1-gi%E1%BB%9Bi-thi%E1%BB%87u)
+- [Cách hoạt động](https://github.com/ngohado/Kotlin-Docs/wiki/Range#2-c%C3%A1ch-ho%E1%BA%A1t-%C4%91%E1%BB%99ng)
+- [Các function hữu ích](https://github.com/ngohado/Kotlin-Docs/wiki/Range#3-c%C3%A1c-function-h%E1%BB%AFu-%C3%ADch)
 
 ## 1. Giới thiệu
 Biểu thức range(phạm vi) `..` là một dạng của function `rangeTo` và sử dụng với toán tử `in` hoặc `!in`. Range được định nghĩa cho bất kỳ kiểu dữ liệu có thể so sánh nào. Tuy nhiên, nó được tối ưu với kiểu dữ liệu kiểu nguyên:
