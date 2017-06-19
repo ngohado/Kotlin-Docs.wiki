@@ -10,9 +10,14 @@
 - [Khởi tạo Lazy](https://github.com/ngohado/Kotlin-Docs/wiki/Idioms#kh%E1%BB%9Fi-t%E1%BA%A1o-lazy)
 - [Extension function](https://github.com/ngohado/Kotlin-Docs/wiki/Idioms#extension-function)
 - [Tạo một singleton](https://github.com/ngohado/Kotlin-Docs/wiki/Idioms#t%E1%BA%A1o-m%E1%BB%99t-singleton)
-- []()
-- []()
-- []()
+- [Kiểm tra null](https://github.com/ngohado/Kotlin-Docs/wiki/Idioms#ki%E1%BB%83m-tra-null)
+- [Chạy một câu lệnh nếu null hoặc không null](https://github.com/ngohado/Kotlin-Docs/wiki/Idioms#ch%E1%BA%A1y-m%E1%BB%99t-c%C3%A2u-l%E1%BB%87nh-n%E1%BA%BFu-null-ho%E1%BA%B7c-kh%C3%B4ng-null)
+- [Gán giá trị cho một biến nếu null hoặc không null](https://github.com/ngohado/Kotlin-Docs/wiki/Idioms#g%C3%A1n-gi%C3%A1-tr%E1%BB%8B-cho-m%E1%BB%99t-bi%E1%BA%BFn-n%E1%BA%BFu-null-ho%E1%BA%B7c-kh%C3%B4ng-null)
+- [Sử dụng when để return](https://github.com/ngohado/Kotlin-Docs/wiki/Idioms#s%E1%BB%AD-d%E1%BB%A5ng-when-%C4%91%E1%BB%83-return)
+- [Biểu thức try/catch](https://github.com/ngohado/Kotlin-Docs/wiki/Idioms#bi%E1%BB%83u-th%E1%BB%A9c-trycatch)
+- [Biểu thức if](https://github.com/ngohado/Kotlin-Docs/wiki/Idioms#bi%E1%BB%83u-th%E1%BB%A9c-if)
+- [Single-expression functions](https://github.com/ngohado/Kotlin-Docs/wiki/Idioms#single-expression-functions)
+- [Gọi nhiều method trên cùng một instance object](https://github.com/ngohado/Kotlin-Docs/wiki/Idioms#g%E1%BB%8Di-nhi%E1%BB%81u-method-tr%C3%AAn-c%C3%B9ng-m%E1%BB%99t-instance-object)
 
 
 ### Tạo một POJO object
