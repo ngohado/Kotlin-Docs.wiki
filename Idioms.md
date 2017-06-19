@@ -1,7 +1,19 @@
 ## Nội dung
--
--
--
+- [Tạo một POJO object](https://github.com/ngohado/Kotlin-Docs/wiki/Idioms#t%E1%BA%A1o-m%E1%BB%99t-pojo-object)
+- [Giá trị mặc định tham số của function](https://github.com/ngohado/Kotlin-Docs/wiki/Idioms#gi%C3%A1-tr%E1%BB%8B-m%E1%BA%B7c-%C4%91%E1%BB%8Bnh-tham-s%E1%BB%91-c%E1%BB%A7a-function)
+- [Lọc một list](https://github.com/ngohado/Kotlin-Docs/wiki/Idioms#l%E1%BB%8Dc-m%E1%BB%99t-list)
+- [Single template](https://github.com/ngohado/Kotlin-Docs/wiki/Idioms#string-template)
+- [Kiểm tra kiểu](https://github.com/ngohado/Kotlin-Docs/wiki/Idioms#ki%E1%BB%83m-tra-ki%E1%BB%83u)
+- [Duyệt một map/list theo cặp](https://github.com/ngohado/Kotlin-Docs/wiki/Idioms#duy%E1%BB%87t-m%E1%BB%99t-maplist-theo-c%E1%BA%B7p)
+- [Sử dụng ranges](https://github.com/ngohado/Kotlin-Docs/wiki/Idioms#s%E1%BB%AD-d%E1%BB%A5ng-ranges)
+- [List/Map chỉ đọc](https://github.com/ngohado/Kotlin-Docs/wiki/Idioms#listmap-ch%E1%BB%89-%C4%91%E1%BB%8Dc)
+- [Khởi tạo Lazy](https://github.com/ngohado/Kotlin-Docs/wiki/Idioms#kh%E1%BB%9Fi-t%E1%BA%A1o-lazy)
+- [Extension function](https://github.com/ngohado/Kotlin-Docs/wiki/Idioms#extension-function)
+- [Tạo một singleton](https://github.com/ngohado/Kotlin-Docs/wiki/Idioms#t%E1%BA%A1o-m%E1%BB%99t-singleton)
+- []()
+- []()
+- []()
+
 
 ### Tạo một POJO object
 
