@@ -286,7 +286,7 @@ Trong trường hợp này, nếu user null hoặc name null, giá trị trả v
   }
 ```
 
-### Toán tử elvis `?.`
+### Toán tử elvis `?:`
 Bình thường, để gán giá trị cho một biến, ta làm như thế này
 
 ```
