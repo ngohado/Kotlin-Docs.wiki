@@ -27,10 +27,13 @@ Tài liệu được xây dựng bởi [Hoa Anh Tú](https://github.com/srinnix1
 - [Enum classes](https://github.com/ngohado/Kotlin-Docs/wiki/Enum-Classes)
 - [Overloading operator (Nạp chồng toán tử)](https://github.com/ngohado/Kotlin-Docs/wiki/Overloading-operator-(N%E1%BA%A1p-ch%E1%BB%93ng-to%C3%A1n-t%E1%BB%AD))
 
-### 19/6/2017
+### 19/06/2017
 - [Range](https://github.com/ngohado/Kotlin-Docs/wiki/Range)
 - [Gọi Java code từ Kotlin](https://github.com/ngohado/Kotlin-Docs/wiki/G%E1%BB%8Di-Java-code-t%E1%BB%AB-Kotlin)
 - [Idioms](https://github.com/ngohado/Kotlin-Docs/wiki/Idioms)
+
+### 20/06/2017
+- [Gọi Kotlin từ Java](https://github.com/ngohado/Kotlin-Docs/wiki/G%E1%BB%8Di-Kotlin-t%E1%BB%AB-Java)
 
 *Các phần tiếp theo sẽ được cập nhật*
 
