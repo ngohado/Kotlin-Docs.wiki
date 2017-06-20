@@ -1,8 +1,15 @@
 ## Nội dung
--
--
--
-- [Null-safety]()
+- [Property](https://github.com/ngohado/Kotlin-Docs/wiki/G%E1%BB%8Di-Kotlin-t%E1%BB%AB-Java#property)
+- [Package-level function](https://github.com/ngohado/Kotlin-Docs/wiki/G%E1%BB%8Di-Kotlin-t%E1%BB%AB-Java#package-level-function)
+- [Instance field](https://github.com/ngohado/Kotlin-Docs/wiki/G%E1%BB%8Di-Kotlin-t%E1%BB%AB-Java#instance-field)
+- [Static field](https://github.com/ngohado/Kotlin-Docs/wiki/G%E1%BB%8Di-Kotlin-t%E1%BB%AB-Java#static-field)
+- [Static method](https://github.com/ngohado/Kotlin-Docs/wiki/G%E1%BB%8Di-Kotlin-t%E1%BB%AB-Java#static-method)
+- [Visibility](https://github.com/ngohado/Kotlin-Docs/wiki/G%E1%BB%8Di-Kotlin-t%E1%BB%AB-Java#visibility)
+- [KClass](https://github.com/ngohado/Kotlin-Docs/wiki/G%E1%BB%8Di-Kotlin-t%E1%BB%AB-Java#kclass)
+- [Xử lý việc xung đột với @JvmName](https://github.com/ngohado/Kotlin-Docs/wiki/G%E1%BB%8Di-Kotlin-t%E1%BB%AB-Java#x%E1%BB%AD-l%C3%BD-vi%E1%BB%87c-xung-%C4%91%E1%BB%8Dt-v%E1%BB%9Bi-jvmname)
+- [Sinh các hàm overload](https://github.com/ngohado/Kotlin-Docs/wiki/G%E1%BB%8Di-Kotlin-t%E1%BB%AB-Java#sinh-c%C3%A1c-h%C3%A0m-overload)
+- [Checked exception](https://github.com/ngohado/Kotlin-Docs/wiki/G%E1%BB%8Di-Kotlin-t%E1%BB%AB-Java#checked-exception)
+- [Null-safety](https://github.com/ngohado/Kotlin-Docs/wiki/G%E1%BB%8Di-Kotlin-t%E1%BB%AB-Java#null-safety)
 
 ## Property
 Một property của một class trong *Kotlin* sẽ được compile thành các thành phần sau trong *Java*:
@@ -255,7 +262,7 @@ Thỉnh thoảng bạn cần gọi một hàm trong *Kotlin* với một tham s�
   kotlin.jvm.JvmClassMappingKt.getKotlinClass(MainView.class)
 ```
 
-## Xử lý việc xung đọt với `@JvmName`
+## Xử lý việc xung đột với `@JvmName`
 Thỉnh thoảng chúng ta có một function trong *Kotlin*, nhưng lại cần các cái tên JVM khác nhau.
 VD:
 
