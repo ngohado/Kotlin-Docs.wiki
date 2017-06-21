@@ -2,6 +2,7 @@
 - [Giới thiệu](https://github.com/ngohado/Kotlin-Docs/wiki/Collection#1-gi%E1%BB%9Bi-thi%E1%BB%87u)
 - [Khởi tạo](https://github.com/ngohado/Kotlin-Docs/wiki/Collection#2-kh%E1%BB%9Fi-t%E1%BA%A1o)
 - [Phân biệt](https://github.com/ngohado/Kotlin-Docs/wiki/Collection#3-ph%C3%A2n-bi%E1%BB%87t)
+- [Một số hàm phổ biến](https://github.com/ngohado/Kotlin-Docs/wiki/Collection#m%E1%BB%99t-s%E1%BB%91-h%C3%A0m-ph%E1%BB%95-bi%E1%BA%BFn)
 
 ## Giới thiệu
 Khác với các nhiều ngôn ngữ khác, *Kotlin* phân biệt rõ ràng giữa collection có thể thay đổi giá trị và collection không thể thay đổi giá trị(`list`, `set`, `map`...). Bởi vậy, việc control chính xác lúc nào dùng loại collection thế nào sẽ giúp giảm thiểu bug và việc thiết kế các API được tốt hơn.
