@@ -1,7 +1,7 @@
 ## Nội dung
-- [Các class exception]()
-- [Checked exception]()
-- [Kiểu Nothing]()
+- [Các class exception](https://github.com/ngohado/Kotlin-Docs/wiki/Exception#c%C3%A1c-class-exception)
+- [Checked exception](https://github.com/ngohado/Kotlin-Docs/wiki/Exception#checked-exception)
+- [Kiểu Nothing](https://github.com/ngohado/Kotlin-Docs/wiki/Exception#ki%E1%BB%83u-nothing)
 
 ## Các class exception
 Tất cả các class exception trong *Kotlin* đều thừa kế từ lớp `Throwable`. Mọi exception đều có một message, stack trace và một optional cause
