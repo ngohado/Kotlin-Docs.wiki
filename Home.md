@@ -35,6 +35,9 @@ Tài liệu được xây dựng bởi [Hoa Anh Tú](https://github.com/srinnix1
 ### 20/06/2017
 - [Gọi Kotlin từ Java](https://github.com/ngohado/Kotlin-Docs/wiki/G%E1%BB%8Di-Kotlin-t%E1%BB%AB-Java)
 
+### 21/06/2017
+- [Exception](https://github.com/ngohado/Kotlin-Docs/wiki/Exception)
+
 *Các phần tiếp theo sẽ được cập nhật*
 
 ## Tài liệu tham khảo
