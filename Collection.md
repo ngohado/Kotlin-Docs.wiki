@@ -397,3 +397,212 @@ Trả về một list là kết quả của logic chuyển đổi được truy�
   }
   print(result) //[3, 7, 8, 10, 13]
 ``` -->
+
+### Các hàm làm việc với các phần tử
+#### contains
+Trả về `true` nếu phần tử nằm trong collection
+
+```
+  var list = mutableListOf("a", "b", "c", null, "d")
+  var result = list.contains("a")
+  print(result) //true
+```
+
+#### elementAt
+Trả về phần tử tại vị trí i hoặc throw `IndexOutOfBoundException` nếu i không nằm trong khoảng chỉ số của collection
+
+```
+  var list = mutableListOf("a", "b", "c", null, "d")
+  var result = list.elementAt(1)
+  print(result) // "a"
+```
+
+#### elementAtOrElse
+Trả về một phần tử ở vị trí i hoặc thực hiện logic được truyền vào nếu chỉ số của collection không nằm trong khoảng chỉ số của collection
+
+```
+  var list = mutableListOf("a", "b", "c", null, "d")
+  var result = list.elementAtOrElse(10, { i ->
+      "null"
+  })
+  print(result) // "null"
+```
+
+#### elementAtOrNull
+Trả về một phần tử ở vị trí i hoặc `null` nếu chỉ số nằm ngoài khoảng chỉ số của collection
+
+```
+  var list = mutableListOf("a", "b", "c", null, "d")
+  var result = list.elementAtOrNull(10)
+  print(result) // null
+```
+
+#### first
+Trả về phần tử đầu tiên thỏa mãn logic truyền vào hoặc throw `NoSuchElementCollection` nếu không có phần tử thỏa mãn logic
+
+```
+  var list = mutableListOf(1, 2, 4, 1, 7)
+  var result = list.first { it > 3 }
+  print(result) // 4
+```
+
+#### firstOrNull
+Trả về giá trị đầu tiên thỏa mãn logic truyền vào hoặc trả về `null` nếu không có phần từ nào thỏa mãn logic
+
+```
+  var list = mutableListOf(1, 2, 4, 1, 7)
+  var result = list.first { it > 9 }
+  print(result) // null
+```
+
+#### indexOf
+Trả về chỉ số đầu tiên của phần tử i hoặc trả về `-1` nếu không có phần tử nào được tìm thấy
+
+```
+  var list = mutableListOf(1, 2, 4, 1, 7)
+  var result = list.indexOf(3)
+  print(result) // -1
+```
+
+#### indexOfFirst
+Trả về chỉ số đầu tiên của phần tử i thỏa mãn logic truyền vào hoặc trả về `-1` nếu không tìm thấy phần tử nào
+
+```
+  var list = mutableListOf(1, 2, 4, 1, 7)
+  var result = list.indexOfFirst { it % 2 == 0 }
+  print(result) // 1
+```
+
+#### indexOfLast
+Trả về chỉ số của phần tử cuối cùng thỏa mãn logic truyền vào hoặc trả về `-1` nếu không tìm thấy phần tử nào
+
+```
+  var list = mutableListOf(1, 2, 4, 1, 7)
+  var result = list.indexOfLast { it % 2 == 0 }
+  print(result) // 2
+```
+
+#### last
+Trả về phần tử cuối cùng thỏa mãn logic truyền vào
+
+```
+  var list = mutableListOf(1, 2, 4, 1, 7)
+  var result = list.indexOfLast { it % 2 == 0 }
+  print(result) // 4
+```
+
+#### lastIndexOf
+Trả về chỉ số cuối cùng của phần tử thỏa mãn logic hoặc `-1` nếu không tìm thấy phần tử nào
+
+```
+  var list = mutableListOf(1, 2, 4, 2, 7)
+  var result = list.lastIndexOf(2)
+  print(result) //3
+```
+
+#### lastOrNull
+Trả về phần tử cuối cùng thỏa mãn logic hoặc `null` nếu không tìm thấy phần tử nào
+
+```
+var list = mutableListOf(1, 2, 4, 2, 7)
+var result = list.lastOrNull(3)
+print(result) // null
+```
+
+#### single
+Trả về phần tử duy nhất thỏa mãn logic truyền vào, throw `NoSuchElementCollection` nếu không có phần tử nào thỏa mãn logic hoặc throw `IllegalArgumentException` nếu có nhiều hơn một phần tử thỏa mãn logic
+
+```
+  var list = mutableListOf(1, 2, 4, 2, 7)
+  var result = list.single { it > 1}
+  print(result) // throw IllegalArgumentException
+```
+
+#### singleOrNull
+Trả về phần tử duy nhất thỏa mãn logic truyền vào và trả về `null` nếu không có phần tử nào thỏa mãn logic hoặc có nhiều hơn một phần tử thỏa mãn logic
+
+```
+  var list = mutableListOf(1, 2, 4, 2, 7)
+  var result = list.singleOrNull { it > 1}
+  print(result) // null
+```
+
+### Các hàm sinh
+#### partition
+Chia collection ban đầu thành một cặp collection(Pair) với collection đầu tiên chứa những phần tử mà logic truyền vào trả về `true` còn collection thứ hai chứa những phần tử mà logic truyền vào trả về `false`
+
+```
+  var list = listOf(1, 2, 4, 2, 7)
+  var result = list.partition { it % 2 == 0 }
+  print(result) // ([2, 4, 2], [1, 7])
+```
+
+#### plus
+Trả về một collection mới bao gồm tất cả các phần tử của collection ban đầu và collection được truyền vào. Vì hàm `plus` là hàm overload của toán tử `+` nên ta có thể sử dụng toán tử `+`
+
+```
+  var list = listOf(1, 2, 4)
+  var listA = listOf(3, 4)
+
+  var result = list.plus(listA)
+  println(result) // [1, 2, 4, 3, 4]
+
+  var result1 = list + listA
+  println(result1) // [1, 2, 4, 3, 4]
+```
+
+#### zip
+Trả về một collection mới là collection của một cặp (Pair) bằng cách kết hợp từng phần tử của collection ban đầu với từng phần tử của collection được truyền vào. Size của collection mới bằng size của collection có size nhỏ hơn
+
+```
+  var list = listOf(1, 2, 4, 2, 7)
+  var listA = listOf(3, 4, 6, 7)
+  var result = list.zip(listA)
+  println(result) // [(1, 3), (2, 4), (4, 6), (2, 7)]
+```
+
+### Các hàm làm việc với thứ tự
+#### reverse
+Trả về một collection với thứ tự các phần tử bị đảo ngược lại
+
+```
+  var list = listOf(1, 2, 4, 2, 7)
+  var result = list.reverse()
+  println(result) // [7, 2, 4, 2, 1]
+```
+
+#### sorted
+Trả về một list đã được sắp xếp theo chiều tăng dần
+
+```
+  var list = listOf(1, 2, 4, 2, 7)
+  var result = list.sorted()
+  println(result) // [1, 2, 2, 4, 7]
+```
+
+#### sortedBy
+Trả về một list các phần tử được sắp xếp bằng logic truyền vào, những phần tử thỏa mãn logic sẽ được xếp vào cuối, những phần tử không thỏa mãn được xếp vào đầu
+
+```
+  var list = listOf(1, 2, 4, 2, 7)
+  var result = list.sortedBy { it > 3 }
+  println(result) // [1, 2, 2, 4, 7]
+```
+
+#### sortedDescending
+Trả về một list đã được sắp xếp theo chiều giảm dần
+
+```
+  var list = listOf(1, 2, 4, 2, 7)
+  var result = list.sortedDescending()
+  println(result) // [7, 4, 2, 2, 1]
+```
+
+#### sortedByDescending
+Trả về một list các phần tử được sắp xếp bằng logic truyền vào, những phần tử thỏa mãn logic sẽ được xếp vào đầu, những phần tử không thỏa mãn được xếp vào cuối
+
+```
+  var list = listOf(1, 2, 4, 2, 7)
+  var result = list.sortedByDescending { it > 3 }
+  println(result) // [4, 7, 1, 2, 2]
+```
