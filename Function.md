@@ -1,4 +1,13 @@
-# Function trong Kotlin
+## Nội dung
+- [Định nghĩa function](https://github.com/ngohado/Kotlin-Docs/wiki/Function#1-%C4%90%E1%BB%8Bnh-ngh%C4%A9a-function)
+- [Parameter](https://github.com/ngohado/Kotlin-Docs/wiki/Function#2-parameter)
+- [Giá trị mặc định cho parameter](https://github.com/ngohado/Kotlin-Docs/wiki/Function#3gi%C3%A1-tr%E1%BB%8B-m%E1%BA%B7c-%C4%91%E1%BB%8Bnh-cho-parameter)
+- [Unit-returning function](https://github.com/ngohado/Kotlin-Docs/wiki/Function#4unit-returning-functions)
+- [Extension function](https://github.com/ngohado/Kotlin-Docs/wiki/Function#5extension-functions)
+- [Return nhiều giá trị (Multiple return values)](https://github.com/ngohado/Kotlin-Docs/wiki/Function#6return-nhi%E1%BB%81u-gi%C3%A1-tr%E1%BB%8B-mutiple-return-values)
+- [Generic function](https://github.com/ngohado/Kotlin-Docs/wiki/Function#7generic-functions)
+- [Infix notation](https://github.com/ngohado/Kotlin-Docs/wiki/Function#8infix-notation)
+- [Function với parameter không xác định](https://github.com/ngohado/Kotlin-Docs/wiki/Function#9function-v%E1%BB%9Bi-parameter-kh%C3%B4ng-x%C3%A1c-%C4%91%E1%BB%8Bnh)
 
 ## 1. Định nghĩa Function
 Function ở trong Kotlin được định nghĩa bằng từ khóa `fun`
