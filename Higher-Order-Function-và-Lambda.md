@@ -1,5 +1,3 @@
-## Higher-Order Functions và Lambdas
-
 Higher-Order function là function có thể nhận một function như một param hoặc có thể trả về một function:
 
 ```
