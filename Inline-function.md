@@ -1,15 +1,9 @@
 ## Nội dung
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
-- []()
+- [Giới thiệu](https://github.com/ngohado/Kotlin-Docs/wiki/Inline-function#gi%E1%BB%9Bi-thi%E1%BB%87u)
+- [noinline](https://github.com/ngohado/Kotlin-Docs/wiki/Inline-function#noinline)
+- [non-local return](https://github.com/ngohado/Kotlin-Docs/wiki/Inline-function#non-local-return)
+- [Xác định cụ thể kiểu param](https://github.com/ngohado/Kotlin-Docs/wiki/Inline-function#reified-type-parameter-x%C3%A1c-%C4%91%E1%BB%8Bnh-c%E1%BB%A5-th%E1%BB%83-ki%E1%BB%83u-param)
+- [Inline property](https://github.com/ngohado/Kotlin-Docs/wiki/Inline-function#inine-property)
 
 ## Giới thiệu
 Chúng ta đã biết khái niệm [high-order function](https://github.com/ngohado/Kotlin-Docs/wiki/Lambdas), việc sử dụng loại function này bộc lộ một số hạn chế lúc runtime: mỗi function là một object và nó giữ [closure](https://github.com/ngohado/Kotlin-Docs/wiki/Higher-Order-Function-v%C3%A0-Lambda#closures) của nó. Bởi vậy, việc cấp phát bộ nhớ (cho cả function object, class) và các lời gọi ảo cho ra một chi phí lúc runtime. Tức là khi gọi các function này, một object sẽ được tạo ra để lưu trữ function và thêm vài function cần thiết cho class nữa. Việc này làm cho số function của project sẽ tăng lên nhanh chóng.
