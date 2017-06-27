@@ -188,4 +188,4 @@ val sum = fun Int.(other: Int): Int = this + other
 ``` 
 
 ### Inline function (Nâng cao)
-*(Coming soon)*
+Inline function được giải thích [ở đây](https://github.com/ngohado/Kotlin-Docs/wiki/Inline-function)
