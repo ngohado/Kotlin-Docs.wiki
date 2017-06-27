@@ -11,7 +11,7 @@ Tài liệu được xây dựng bởi [Hoa Anh Tú](https://github.com/srinnix1
 ### 09/06/2017
 - [Kotlin cơ bản](https://github.com/ngohado/Kotlin-Docs/wiki/Basic)
 - [Function trong kotlin](https://github.com/ngohado/Kotlin-Docs/wiki/Function)
-- [Higher Order Function và Lambda trong kotlin](https://github.com/ngohado/Kotlin-Docs/wiki/Lambdas)
+- [Higher Order Function và Lambda trong kotlin](https://github.com/ngohado/Kotlin-Docs/wiki/Higher-Order-Function-v%C3%A0-Lambda)
 - [Bắt đầu với kotlin trên Android Studio](https://github.com/ngohado/Kotlin-Docs/wiki/Getting-started-with-Kotlin-in-Android-Studio)
 ### 12/06/2017
 - [Property và field](https://github.com/ngohado/Kotlin-Docs/wiki/Property-v%C3%A0-field)
