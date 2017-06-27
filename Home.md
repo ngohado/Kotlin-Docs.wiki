@@ -38,6 +38,9 @@ Tài liệu được xây dựng bởi [Hoa Anh Tú](https://github.com/srinnix1
 ### 21/06/2017
 - [Exception](https://github.com/ngohado/Kotlin-Docs/wiki/Exception)
 
+### 27/06/2017
+- [Inline function](https://github.com/ngohado/Kotlin-Docs/wiki/Inline-function)
+
 *Các phần tiếp theo sẽ được cập nhật*
 
 ## Tài liệu tham khảo
