@@ -8,7 +8,7 @@
 - [Generic function](https://github.com/ngohado/Kotlin-Docs/wiki/Function#7generic-functions)
 - [Infix notation](https://github.com/ngohado/Kotlin-Docs/wiki/Function#8infix-notation)
 - [Function với parameter không xác định](https://github.com/ngohado/Kotlin-Docs/wiki/Function#9function-v%E1%BB%9Bi-parameter-kh%C3%B4ng-x%C3%A1c-%C4%91%E1%BB%8Bnh)
-- [Inline function]()
+- [Inline function](https://github.com/ngohado/Kotlin-Docs/wiki/Function#10-inline-function)
 
 ## 1. Định nghĩa Function
 Function ở trong Kotlin được định nghĩa bằng từ khóa `fun`
