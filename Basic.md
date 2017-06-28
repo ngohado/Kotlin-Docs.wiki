@@ -483,6 +483,7 @@ Vòng lặp `for` có thể sử dụng để duyệt bất kỳ thứ gì cung 
   - Có một member hoặc extension function `next()`
   - Có một member hoặc extension function `hasNext` trả về kiểu `Boolean`
 Tất cả 3 function này đều cần được đánh dấu là `operator`
+
 VD:
 
 ```
