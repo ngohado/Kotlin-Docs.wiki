@@ -511,7 +511,7 @@ VD:
   }
 ```
 
-Một vòng lặp `for` đối với một array sẽ được compile thành một vòng lặp index mà khoogn cần tạo một iterator object:
+Một vòng lặp `for` đối với một array sẽ được compile thành một vòng lặp index mà không cần tạo một iterator object:
 
 ```
   //Kotlin
