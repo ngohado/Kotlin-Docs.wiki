@@ -478,6 +478,81 @@ Hoặc kiểu dữ liệu
 ```
 
 ### c. Cấu trúc for
+Vòng lặp `for` có thể sử dụng để duyệt bất kỳ thứ gì cung cấp một iterator. VD:
+- Có một member hoặc extension function tên là `iterator()`, kiểu trả về là `Iterator`
+  - Có một member hoặc extension function `next()`
+  - Có một member hoặc extension function `hasNext` trả về kiểu `Boolean`
+Tất cả 3 function này đều cần được đánh dấu là `operator`
+VD:
+
+```
+  class DateRange(start: Int, val end: Int) {
+      var current = start
+
+      operator fun iterator(): Iterator<Int>{
+          return object : Iterator<Int>{
+              override fun next(): Int {
+                  val result = current
+                  current++
+                  return result
+              }
+
+              override fun hasNext(): Boolean {
+                  return current <= end
+              }
+          }
+      }
+  }
+
+  //for
+  for (i in DateRange(1, 10)) {
+      print(i) //1..10
+  }
+```
+
+Một vòng lặp `for` đối với một array sẽ được compile thành một vòng lặp index mà khoogn cần tạo một iterator object:
+
+```
+  //Kotlin
+  var array: Array<Int> = arrayOf(1,2,5,6,7)
+  for (i in array) {
+    // do something
+  }
+
+  //Decompile code
+  Object[] elements$iv = new Integer[]{Integer.valueOf(1), Integer.valueOf(2), Integer.valueOf(5),Integer.valueOf(6), Integer.valueOf(7)};
+  Integer[] array = elements$iv;
+
+  for(int var4 = 0; var4 < array.length; ++var4) {
+     int i = array[var4].intValue();
+  }
+```
+Nếu bạn muốn duyệt qua một array hoặc một list bằng các chỉ số, bạn có thể làm như sau:
+
+```
+  val array = arrayOf(1,3,2,6,8)
+  for (i in array.indices) {
+      print(array[i]) //13268
+  }
+```
+Lưu ý rằng việc duyệt qua một phạm vi (iteration through a range) được compile thanh một cách thực thi tối ưu mà không phải cần thêm object nào được tạo ra
+
+Ngoài ra, bạn có thể sử dụng function `withIndex` trong thư viện chuẩn:
+
+```
+  val array = arrayOf(1,3,2,6,8)
+  for (pair in array.withIndex()) {
+      println("element at ${pair.index} is ${pair.value}")
+  }
+
+  //result
+  //element at 0 is 1
+  //element at 1 is 3
+  //element at 2 is 2
+  //element at 3 is 6
+  //element at 4 is 8
+```
+
 Một số so sánh
 
 - Vòng lặp xuôi
@@ -543,15 +618,6 @@ Một số so sánh
 **Kotlin**
 
 ```
-  for (item: Int in ints){
-
-  }
-```
-
--	Vòng lặp for có thể sử dụng để duyệt bất kỳ thứ gì cung cấp một iterator, kể cả array
-
-```
-  var ints: Array<Int> = arrayOf(1, 3, 5, 6, 7)
   for (item: Int in ints){
 
   }
