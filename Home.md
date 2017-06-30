@@ -41,6 +41,9 @@ Tài liệu được xây dựng bởi [Hoa Anh Tú](https://github.com/srinnix1
 ### 27/06/2017
 - [Inline function](https://github.com/ngohado/Kotlin-Docs/wiki/Inline-function)
 
+## 30/06/2017
+- [Delegation](https://github.com/ngohado/Kotlin-Docs/wiki/Delegation)
+
 *Các phần tiếp theo sẽ được cập nhật*
 
 ## Tài liệu tham khảo
