@@ -44,6 +44,9 @@ Tài liệu được xây dựng bởi [Hoa Anh Tú](https://github.com/srinnix1
 ## 30/06/2017
 - [Delegation](https://github.com/ngohado/Kotlin-Docs/wiki/Delegation)
 
+## 03/07/2017
+- [Delegated property](https://github.com/ngohado/Kotlin-Docs/wiki/Delegated-property)
+
 *Các phần tiếp theo sẽ được cập nhật*
 
 ## Tài liệu tham khảo
