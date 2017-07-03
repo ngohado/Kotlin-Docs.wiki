@@ -1,9 +1,8 @@
 ## Nội dung
-- [Giới thiệu]()
-- [Delegate chuẩn]()
-- [Local delegated property]()
-- [Yêu cầu của delegated property]()
-- []()
+- [Giới thiệu](https://github.com/ngohado/Kotlin-Docs/wiki/Delegated-property#gi%E1%BB%9Bi-thi%E1%BB%87u)
+- [Delegate chuẩn](https://github.com/ngohado/Kotlin-Docs/wiki/Delegated-property#delegate-chu%E1%BA%A9n)
+- [Local delegated property](https://github.com/ngohado/Kotlin-Docs/wiki/Delegated-property#local-delegated-property-t%E1%BB%AB-kotlin-11)
+- [Yêu cầu của delegated property](https://github.com/ngohado/Kotlin-Docs/wiki/Delegated-property#y%C3%AAu-c%E1%BA%A7u-c%E1%BB%A7a-delegated-property)
 
 ## Giới thiệu
 Với các property trong một class, chúng ta bắt buộc phải khởi tạo chúng hoặc sử dụng constructor để gán giá trị ngay khi khởi tạo đối tượng. Tuy nhiên, đôi lúc chúng ta lại muốn khởi tạo những property này chỉ khi truy cập lần đầu tiên vào property đó. Để thực hiện điều này, *Kotlin* cung cấp delegated property thông qua những chức năng sau:
