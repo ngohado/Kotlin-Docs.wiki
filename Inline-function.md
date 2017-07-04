@@ -60,8 +60,8 @@ Việc sử dụng inline function cũng có một số hạn chế. Đó là:
 - Một inline function không thể tự gọi lại chính nó một cách trực tiếp hoặc gọi gián tiếp thông qua một inline funciton khác.
 - Một public inline function được khai báo ở trong một class chỉ có thể truy cập vào các public function và public field của class đó
 - Số lượng dòng code sẽ tăng lên. Việc inline một function dài, phức tạp nhiều lần sẽ được compiler sinh ra code tương ứng.
-Bởi vậy, lời khuyên ở đây là:
 
+Bởi vậy, lời khuyên ở đây là:
 >Giữ các inline function ngắn gọn, chuyển các khối code lớn vào trong các non-inline function nếu cần.
 
 ## noinline
@@ -119,7 +119,7 @@ Những return này (bên trong lambda, nhưng thoát ra function xung quanh) đ
       return false
   }
 ```
-Lưu ý rằng một số inline function có thể gọi lambda được truyền vào như một param một cách gián tiếp từ body của function đó. Tuy nhiên, từ một ngữ cảnh thực thi khác như là một local object hay function lồng. Trong những trường hợp đó, luồng điều khiển non-local là được cho phép. Để thể hiện điều đó, lambda param cần được đánh dấu bằng từ khóa `crossinline`:
+Lưu ý rằng inline function bên trong function có thể gọi lambda được truyền vào function chứa nó như một param một cách gián tiếp trong một ngữ cảnh thực thi như là một local object hay function lồng. Trong những trường hợp đó, luồng điều khiển non-local là được cho phép. Để thể hiện điều đó, lambda param cần được đánh dấu bằng từ khóa `crossinline`:
 
 ```
   inline fun f(crossinline body: () -> Unit) {
