@@ -13,8 +13,8 @@
 
 ## Property
 Một property của một class trong *Kotlin* sẽ được compile thành các thành phần sau trong *Java*:
-- Một hàm getter với tên được suy ra từ tên thuộc tính và thêm tiền tố `get`
-- Một hàm setter với tên được suy ra từ tên thuộc tính và thêm tiền tố `set`(hàm setter chỉ được sinh với property kiểu `var`)
+- Một hàm getter với tên được suy ra từ tên property và thêm tiền tố `get`
+- Một hàm setter với tên được suy ra từ tên property và thêm tiền tố `set`(hàm setter chỉ được sinh với property kiểu `var`)
 - Một field với phạm vi truy cập là `private` với tên trùng với tên property (chỉ với property có [backing field](https://github.com/ngohado/Kotlin-Docs/wiki/Property-v%C3%A0-field#3-backing-field))
 
 VD:
